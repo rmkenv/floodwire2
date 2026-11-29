@@ -162240,11 +162240,219 @@
         "osm_id": 237889,
         "run_at": "2026-11-28T15:13:07.141228+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2062682,
+          33.9510011
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/is-big-storm-coming-southern-california-tuesday-rain-flash-flood-los-angeles-december-1",
+        "title": "Is a big storm coming to Southern California? Yes, Tuesday brings heavy rain and flash flood risk",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T04:24:00Z",
+        "url": "https://www.nacionale.com/en/articles/is-big-storm-coming-southern-california-tuesday-rain-flash-flood-los-angeles-december-1",
+        "mention_text": "Southern California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southern @ California, Southern Avenue, South Gate, Los Angeles County, California, 90280, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 11056179472,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.6749486,
+          33.3926893
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/11/25/flood-warning-issued-for-delta-until-thursday-evening/",
+        "title": "Flood warning issued for Delta until Thursday evening",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-25T17:48:29Z",
+        "url": "https://www.eastbaytimes.com/2026/11/25/flood-warning-issued-for-delta-until-thursday-evening/",
+        "mention_text": "Delta",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Delta County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839215,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://mlq.ai/news/forecasters-put-los-angeles-at-moderate-flash-flood-risk-for-tuesday-storm/",
+        "title": "Forecasters put Los Angeles at moderate flash flood risk for Tuesday storm",
+        "source": "MLQ.ai",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T05:06:22Z",
+        "url": "https://mlq.ai/news/forecasters-put-los-angeles-at-moderate-flash-flood-risk-for-tuesday-storm/",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.035833,
+          41.434444
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.rewindradio.co.uk/news/news/river-hayle-flood-warning-issued-as-heavy-rain-sweeps-cornwall/",
+        "title": "River Hayle flood warning issued as heavy rain sweeps Cornwall",
+        "source": "Cornwall's Rewind Radio",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-25T08:21:00Z",
+        "url": "https://www.rewindradio.co.uk/news/news/river-hayle-flood-warning-issued-as-heavy-rain-sweeps-cornwall/",
+        "mention_text": "Cornwall",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Town of Cornwall, Orange County, New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 3249297,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.2063916,
+          42.6778969
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/23/singapore-says-high-tides-raise-flash-flood-risk-from-nov-26-to-28-during-christmas-period-and-in-late-january",
+        "title": "Singapore says high tides raise flash flood risk from Nov 26 to 28, during Christmas period and in late January",
+        "source": "The Star",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-23T13:05:00Z",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/23/singapore-says-high-tides-raise-flash-flood-risk-from-nov-26-to-28-during-christmas-period-and-in-late-january",
+        "mention_text": "Singapore",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Singapore, Saugatuck Township, Allegan County, Michigan, 49453, United States",
+        "osm_type": "hamlet",
+        "osm_id": 12582109702,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7841398,
+          38.7990645
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx0vt4oz00170hqu5r7t3lio",
+        "title": "Watch 9News Latest Stories - Season 2026 - South-east Queensland flood watch after Gold Coast hit by flash flooding",
+        "source": "9Now",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-28T20:47:18Z",
+        "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx0vt4oz00170hqu5r7t3lio",
+        "mention_text": "Queensland",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Queensland, Mellwood, Prince George's County, Maryland, 20772, United States",
+        "osm_type": "statistical",
+        "osm_id": 14121326,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6287114,
+          41.9048559
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx0vt4oz00170hqu5r7t3lio",
+        "title": "Watch 9News Latest Stories - Season 2026 - South-east Queensland flood watch after Gold Coast hit by flash flooding",
+        "source": "9Now",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-28T20:47:18Z",
+        "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx0vt4oz00170hqu5r7t3lio",
+        "mention_text": "Gold Coast",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Gold Coast, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+        "osm_type": "quarter",
+        "osm_id": 153361299,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3077942,
+          37.7140291
+        ]
+      },
+      "properties": {
+        "article_id": "https://abc7news.com/post/preparing-el-nio-restoring-san-francisco-bay-tidal-marsh-could-help-combat-king-tide-flooding-experts-say/20059704/",
+        "title": "Preparing for El Ni\u00f1o: Restoring San Francisco Bay tidal marsh could help combat king tide flooding, experts say",
+        "source": "ABC7 Bay Area",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T03:21:43Z",
+        "url": "https://abc7news.com/post/preparing-el-nio-restoring-san-francisco-bay-tidal-marsh-could-help-combat-king-tide-flooding-experts-say/20059704/",
+        "mention_text": "San Francisco Bay",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "San Francisco Bay, San Mateo County, California, United States",
+        "osm_type": "bay",
+        "osm_id": 9451753,
+        "run_at": "2026-11-29T15:13:04.991912+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-11-28T15:13:07.161139+00:00",
-    "total_features": 6240
+    "last_updated": "2026-11-29T15:13:05.017430+00:00",
+    "total_features": 6248
   }
 }
