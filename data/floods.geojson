@@ -162448,11 +162448,401 @@
         "osm_id": 9451753,
         "run_at": "2026-11-29T15:13:04.991912+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.13973,
+          26.5781179
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sfchronicle.com/weather-forecast/article/los-angeles-rainfall-22555424.php",
+        "title": "Los Angeles could get a month\u2019s worth of rain Tuesday as flash flood risk hits highest level",
+        "source": "San Francisco Chronicle",
+        "outlet_city": "Houston",
+        "outlet_region": "Texas",
+        "published_at": "2026-11-30T12:00:52Z",
+        "url": "https://www.sfchronicle.com/weather-forecast/article/los-angeles-rainfall-22555424.php",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Hidalgo County, Texas, United States",
+        "osm_type": "hamlet",
+        "osm_id": 151347575,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nbcsandiego.com/news/local/heavy-rain-flash-flood-threat-loom-for-san-diego-county/4107732/",
+        "title": "Heavy rain, flash flood threat loom for San Diego County",
+        "source": "NBC 7 San Diego",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T13:57:56Z",
+        "url": "https://www.nbcsandiego.com/news/local/heavy-rain-flash-flood-threat-loom-for-san-diego-county/4107732/",
+        "mention_text": "San Diego County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0372472,
+          33.7219991
+        ]
+      },
+      "properties": {
+        "article_id": "https://patch.com/california/temecula/flood-warning-issued-severe-weather-outlook-torrential-downpours-bear-down",
+        "title": "Flood Warning Issued, Severe Weather Outlook, As 'Torrential Downpours' Bear Down On Riverside County",
+        "source": "Patch",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T17:09:30Z",
+        "url": "https://patch.com/california/temecula/flood-warning-issued-severe-weather-outlook-torrential-downpours-bear-down",
+        "mention_text": "Riverside County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Riverside County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396495,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1484131,
+          36.1674263
+        ]
+      },
+      "properties": {
+        "article_id": "https://lasvegassun.com/news/2026/nov/30/soaking-storm-to-hit-las-vegas-and-region-up-to-23/",
+        "title": "Soaking storm to hit Las Vegas and region: Up to 2.3 inches of rain, flash flood risk and mountain snow",
+        "source": "Las Vegas Sun",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T17:45:00Z",
+        "url": "https://lasvegassun.com/news/2026/nov/30/soaking-storm-to-hit-las-vegas-and-region-up-to-23/",
+        "mention_text": "Las Vegas",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Las Vegas, Clark County, Nevada, United States",
+        "osm_type": "administrative",
+        "osm_id": 170117,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.modernghana.com/videonews/abc/1/763117",
+        "title": "Rare Level 4 Flash Flood Risk In Los Angeles. What You Need To Know - November 30",
+        "source": "Modern Ghana",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T10:50:00Z",
+        "url": "https://www.modernghana.com/videonews/abc/1/763117",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+        "title": "Rare Level 4 flash flood risk issued for Los Angeles as Super El Ni\u00f1o-fueled storm threatens 30+ million",
+        "source": "FOX Weather",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-28T17:57:00Z",
+        "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox.com/watch/clip/fmc-ia56ra0tkyk5cuzh/southern-california-faces-major-flash-flood-threat-from-incoming-storm",
+        "title": "Watch Southern California faces major flash flood threat from incoming storm - Weather Command Weekend",
+        "source": "FOX One",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-28T16:58:55Z",
+        "url": "https://www.fox.com/watch/clip/fmc-ia56ra0tkyk5cuzh/southern-california-faces-major-flash-flood-threat-from-incoming-storm",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2803869,
+          42.753968
+        ]
+      },
+      "properties": {
+        "article_id": "https://cloverdalereporter.com/2026/11/29/coastal-flood-warning-issued-for-delta-surrey-and-white-rock/",
+        "title": "Coastal flood warning issued for Delta, Surrey and White Rock",
+        "source": "Cloverdale Reporter",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T21:02:15Z",
+        "url": "https://cloverdalereporter.com/2026/11/29/coastal-flood-warning-issued-for-delta-surrey-and-white-rock/",
+        "mention_text": "White Rock",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "White Rock, Town of Petersburgh, Rensselaer County, New York, 05261, United States",
+        "osm_type": "peak",
+        "osm_id": 357597174,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2062682,
+          33.9510011
+        ]
+      },
+      "properties": {
+        "article_id": "https://deeparrival.com/news/southern-california-storm-flash-flood-risk-december-1-2026/",
+        "title": "Southern California Flash Flood Risk Peaks Tuesday, Dec. 1",
+        "source": "deeparrival.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T14:19:16Z",
+        "url": "https://deeparrival.com/news/southern-california-storm-flash-flood-risk-december-1-2026/",
+        "mention_text": "Southern California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southern @ California, Southern Avenue, South Gate, Los Angeles County, California, 90280, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 11056179472,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2803869,
+          42.753968
+        ]
+      },
+      "properties": {
+        "article_id": "https://surreynowleader.com/2026/11/29/coastal-flood-warning-issued-for-delta-surrey-and-white-rock/",
+        "title": "Coastal flood warning issued for Delta, Surrey and White Rock",
+        "source": "Surrey Now-Leader",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T21:01:32Z",
+        "url": "https://surreynowleader.com/2026/11/29/coastal-flood-warning-issued-for-delta-surrey-and-white-rock/",
+        "mention_text": "White Rock",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "White Rock, Town of Petersburgh, Rensselaer County, New York, 05261, United States",
+        "osm_type": "peak",
+        "osm_id": 357597174,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8959525,
+          34.5294394
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318316616.html",
+        "title": "Pender County under a flood advisory until Thursday evening triggered by excessive rainfall",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T14:44:14Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318316616.html",
+        "mention_text": "Pender County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pender County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528732,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.769544,
+          48.1179702
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318309184.html",
+        "title": "UPDATE: Port Townsend area placed under a coastal flood advisory Monday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T06:37:05Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318309184.html",
+        "mention_text": "Port Townsend",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Port Townsend, Jefferson County, Washington, United States",
+        "osm_type": "administrative",
+        "osm_id": 237889,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6713406,
+          -14.2386042
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318312383.html",
+        "title": "Coastal flood advisory affecting Eastern Strait of Juan de Fuca Monday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T06:39:06Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318312383.html",
+        "mention_text": "Eastern Strait",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Vai\u02bbava Strait, Vatia, Vaifanua County, Eastern District, American Samoa, United States",
+        "osm_type": "strait",
+        "osm_id": 836511494,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9220813,
+          35.1279594
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318283024.html",
+        "title": "UPDATE: Coastal flood advisory issued for Ocracoke Island and Hatteras Island",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-27T19:16:00Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318283024.html",
+        "mention_text": "Ocracoke Island",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Ocracoke Island, Ocracoke, Hyde County, North Carolina, 27960, United States",
+        "osm_type": "island",
+        "osm_id": 7454511,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4805684,
+          35.4849292
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318283024.html",
+        "title": "UPDATE: Coastal flood advisory issued for Ocracoke Island and Hatteras Island",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-27T19:16:00Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318283024.html",
+        "mention_text": "Hatteras Island",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hatteras Island, Rodanthe, Dare County, North Carolina, United States",
+        "osm_type": "island",
+        "osm_id": 1140928,
+        "run_at": "2026-11-30T18:29:51.167668+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-11-29T15:13:05.017430+00:00",
-    "total_features": 6248
+    "last_updated": "2026-11-30T18:29:51.193133+00:00",
+    "total_features": 6263
   }
 }
