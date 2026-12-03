@@ -164372,11 +164372,1155 @@
         "osm_id": 559404344,
         "run_at": "2026-12-02T01:21:52.126426+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+        "title": "Flash flood threat shifts from California to Southwest",
+        "source": "The Weather Channel",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T22:54:00Z",
+        "url": "https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5208718,
+          40.1989597
+        ]
+      },
+      "properties": {
+        "article_id": "https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+        "title": "Flash flood threat shifts from California to Southwest",
+        "source": "The Weather Channel",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T22:54:00Z",
+        "url": "https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+        "mention_text": "Southwest",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southwest, Mount Pleasant Township, Westmoreland County, Pennsylvania, 15685, United States",
+        "osm_type": "hamlet",
+        "osm_id": 158365843,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4032216,
+          33.9818243
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.latimes.com/socal/daily-pilot/news/story/2026-12-02/swift-water-rescue-from-santa-ana-river-snarls-405-freeway-traffic",
+        "title": "Swift water rescue from Santa Ana River snarls 405 Freeway traffic",
+        "source": "Los Angeles Times",
+        "outlet_city": "Los Angeles",
+        "outlet_region": "California",
+        "published_at": "2026-12-02T22:19:49Z",
+        "url": "https://www.latimes.com/socal/daily-pilot/news/story/2026-12-02/swift-water-rescue-from-santa-ana-river-snarls-405-freeway-traffic",
+        "mention_text": "Santa Ana River",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Santa Ana River, Riverside County, California, United States",
+        "osm_type": "river",
+        "osm_id": 19275879,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4145468,
+          29.9032284
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.floridatoday.com/story/weather/2026/12/02/flood-warning-issued-for-brevard-area-around-st-johns/93048207007/",
+        "title": "Flood warning issued for Brevard area around St. Johns",
+        "source": "Florida Today",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T13:54:00Z",
+        "url": "https://www.floridatoday.com/story/weather/2026/12/02/flood-warning-issued-for-brevard-area-around-st-johns/93048207007/",
+        "mention_text": "St. Johns",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Saint Johns County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210689,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0833144,
+          34.8253019
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dailybulletin.com/2026/12/02/update-flood-warning-issued-for-san-bernardino-and-inyo-counties-until-wednesday-night-caused-by-heavy-rain/",
+        "title": "Update: Flood warning issued for San Bernardino and Inyo counties until Wednesday night caused by heavy rain",
+        "source": "Daily Bulletin",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-03T03:40:41Z",
+        "url": "https://www.dailybulletin.com/2026/12/02/update-flood-warning-issued-for-san-bernardino-and-inyo-counties-until-wednesday-night-caused-by-heavy-rain/",
+        "mention_text": "San Bernardino",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Bernardino County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396509,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0833144,
+          34.8253019
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sbsun.com/2026/12/01/flash-flood-warning-active-for-riverside-and-san-bernardino-counties-tuesday-morning-urgent-action-advised/",
+        "title": "Flash flood warning active for Riverside and San Bernardino counties Tuesday morning \u2013 urgent action advised",
+        "source": "San Bernardino Sun",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T08:03:21Z",
+        "url": "https://www.sbsun.com/2026/12/01/flash-flood-warning-active-for-riverside-and-san-bernardino-counties-tuesday-morning-urgent-action-advised/",
+        "mention_text": "San Bernardino",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "San Bernardino County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396509,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "article_id": "https://fox5sandiego.com/news/local-news/san-diego/nws-flash-flood-safety-tips/",
+        "title": "NWS shares safety tips amid San Diego flash flood warning",
+        "source": "FOX 5 San Diego & KUSI News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T05:19:45Z",
+        "url": "https://fox5sandiego.com/news/local-news/san-diego/nws-flash-flood-safety-tips/",
+        "mention_text": "San Diego",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "San Diego, San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 253832,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9456751,
+          35.8681298
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nature.com/articles/s41598-026-75974-3",
+        "title": "Flash flood hazard assessment under climate change using satellite imagery, HEC-HMS and GIS-based AHP in Wadi El-Natrun, Egypt",
+        "source": "Nature",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T13:01:28Z",
+        "url": "https://www.nature.com/articles/s41598-026-75974-3",
+        "mention_text": "Egypt",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Egypt, Craighead County, Arkansas, 72427, United States",
+        "osm_type": "administrative",
+        "osm_id": 13765953,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2062682,
+          33.9510011
+        ]
+      },
+      "properties": {
+        "article_id": "https://thebusinessjournal.com/southern-california-storm-flash-flooding-evacuations/",
+        "title": "Southern California storm brings life-threatening flash flood risk",
+        "source": "The Business Journal",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T17:58:41Z",
+        "url": "https://thebusinessjournal.com/southern-california-storm-flash-flooding-evacuations/",
+        "mention_text": "Southern California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southern @ California, Southern Avenue, South Gate, Los Angeles County, California, 90280, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 11056179472,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.6991696,
+          42.8855277
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kold.com/video/2026/12/02/tucson-now-swift-water-rescue-near-grant-craycroft/",
+        "title": "TUCSON NOW: Swift water rescue near Grant, Craycroft",
+        "source": "KOLD",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T15:01:00Z",
+        "url": "https://www.kold.com/video/2026/12/02/tucson-now-swift-water-rescue-near-grant-craycroft/",
+        "mention_text": "Grant",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Grant County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 1792814,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0260261,
+          36.204178
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.8newsnow.com/news/local-news/flash-flood-warning-issued-in-pahrump-as-heavy-rain-reported/",
+        "title": "Flash flood warning issued in Pahrump as heavy rain reported",
+        "source": "KLAS 8 News Now",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T22:30:12Z",
+        "url": "https://www.8newsnow.com/news/local-news/flash-flood-warning-issued-in-pahrump-as-heavy-rain-reported/",
+        "mention_text": "Pahrump",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Pahrump, Nye County, Nevada, United States",
+        "osm_type": "census",
+        "osm_id": 170101,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.3681428,
+          33.629247
+        ]
+      },
+      "properties": {
+        "article_id": "https://ktar.com/watch/shorts/driver-rescued-from-flash-flood-in-surprise/01a238eb-7608-8008-ef56-5487f2b5088a",
+        "title": "Driver rescued from flash flood in Surprise",
+        "source": "KTAR News 92.3 FM",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T22:41:25Z",
+        "url": "https://ktar.com/watch/shorts/driver-rescued-from-flash-flood-in-surprise/01a238eb-7608-8008-ef56-5487f2b5088a",
+        "mention_text": "Surprise",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Surprise, Maricopa County, Arizona, United States",
+        "osm_type": "administrative",
+        "osm_id": 110832,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.independent.co.uk/bulletin/news/southern-california-floods-flash-warning-b3095498.html",
+        "title": "California storm triggers flash flood warnings with one presumed dead",
+        "source": "The Independent",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T15:01:00Z",
+        "url": "https://www.independent.co.uk/bulletin/news/southern-california-floods-flash-warning-b3095498.html",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://abc17news.com/news/national-world/cnn-national/2026/12/01/flash-flood-warnings-issued-as-powerful-storm-hits-california/",
+        "title": "Flash flood warnings issued as powerful storm hits California",
+        "source": "ABC17NEWS",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T18:16:01Z",
+        "url": "https://abc17news.com/news/national-world/cnn-national/2026/12/01/flash-flood-warnings-issued-as-powerful-storm-hits-california/",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2062682,
+          33.9510011
+        ]
+      },
+      "properties": {
+        "article_id": "https://christianindex.org/stories/southern-california-faces-flash-flood-landslide-threats-from-powerful-storm,109126",
+        "title": "Southern California faces flash flood, landslide threats from powerful storm",
+        "source": "The Christian Index",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T18:03:08Z",
+        "url": "https://christianindex.org/stories/southern-california-faces-flash-flood-landslide-threats-from-powerful-storm,109126",
+        "mention_text": "Southern California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southern @ California, Southern Avenue, South Gate, Los Angeles County, California, 90280, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 11056179472,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1037431,
+          32.6853716
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.waow.com/video/watch-swift-water-rescue-team-saves-e-scooter-rider-clinging-to-fence-in-san-diego/video_c217d0ec-5d6a-5ed3-91ae-9980976346ab.html",
+        "title": "WATCH: Swift Water Rescue Team Saves E-Scooter Rider Clinging to Fence in San Diego Flood",
+        "source": "WAOW",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T15:05:00Z",
+        "url": "https://www.waow.com/video/watch-swift-water-rescue-team-saves-e-scooter-rider-clinging-to-fence-in-san-diego/video_c217d0ec-5d6a-5ed3-91ae-9980976346ab.html",
+        "mention_text": "San Diego Flood",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Cottonwood Flood Control, Shelltown, San Diego, San Diego County, California, 91950, United States",
+        "osm_type": "stream",
+        "osm_id": 6024811,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1037431,
+          32.6853716
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kimt.com/video/watch-swift-water-rescue-team-saves-e-scooter-rider-clinging-to-fence-in-san-diego/video_5ece8941-bfa0-56cc-ba0f-6d860bf01e62.html",
+        "title": "WATCH: Swift Water Rescue Team Saves E-Scooter Rider Clinging to Fence in San Diego Flood",
+        "source": "KIMT",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T15:05:00Z",
+        "url": "https://www.kimt.com/video/watch-swift-water-rescue-team-saves-e-scooter-rider-clinging-to-fence-in-san-diego/video_5ece8941-bfa0-56cc-ba0f-6d860bf01e62.html",
+        "mention_text": "San Diego Flood",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Cottonwood Flood Control, Shelltown, San Diego, San Diego County, California, 91950, United States",
+        "osm_type": "stream",
+        "osm_id": 6024811,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.foxweather.com/watch/fmc-e25wrpzvas1bpyoa",
+        "title": "Millions of people in Los Angeles are under a serious flash flood threat as severe storms lash the West Coast",
+        "source": "FOX Weather",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T16:51:42Z",
+        "url": "https://www.foxweather.com/watch/fmc-e25wrpzvas1bpyoa",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4051088,
+          34.0222263
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.foxweather.com/watch/fmc-e25wrpzvas1bpyoa",
+        "title": "Millions of people in Los Angeles are under a serious flash flood threat as severe storms lash the West Coast",
+        "source": "FOX Weather",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T16:51:42Z",
+        "url": "https://www.foxweather.com/watch/fmc-e25wrpzvas1bpyoa",
+        "mention_text": "the West Coast",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "West Coast, Motor Avenue, Palms, Los Angeles, Los Angeles County, California, 90232, United States",
+        "osm_type": "plumber",
+        "osm_id": 3960923726,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6495508,
+          37.7633081
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318323741.html",
+        "title": "UPDATE: Coastal flood advisory issued for San Juan County early Wednesday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-03T00:39:10Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318323741.html",
+        "mention_text": "San Juan County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Juan County, Colorado, 81433, United States",
+        "osm_type": "administrative",
+        "osm_id": 416522,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline until Tuesday afternoon",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T19:14:54Z",
+        "url": "https://www.mercurynews.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline until Tuesday afternoon",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T19:14:54Z",
+        "url": "https://www.mercurynews.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318362226.html",
+        "title": "UPDATE: Coastal flood advisory affecting Big Sur and San Francisco County until Tuesday afternoon",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-03T05:35:11Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318362226.html",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.9006119,
+          37.6483934
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sbsun.com/2026/12/01/flood-advisory-in-place-for-inland-empire-tuesday-morning-triggered-by-prolonged-rain/",
+        "title": "Flood advisory in place for Inland Empire Tuesday morning triggered by prolonged rain",
+        "source": "San Bernardino Sun",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T22:41:49Z",
+        "url": "https://www.sbsun.com/2026/12/01/flood-advisory-in-place-for-inland-empire-tuesday-morning-triggered-by-prolonged-rain/",
+        "mention_text": "Inland Empire",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Inland Avenue, Empire, Stanislaus County, California, 95319, United States",
+        "osm_type": "residential",
+        "osm_id": 10601531,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318332183.html",
+        "title": "UPDATE: Flood advisory for Los Angeles and Ventura County expected to expire at 1 a.m.",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T09:09:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318332183.html",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.0779359,
+          34.4458248
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318332183.html",
+        "title": "UPDATE: Flood advisory for Los Angeles and Ventura County expected to expire at 1 a.m.",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T09:09:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318332183.html",
+        "mention_text": "Ventura County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Ventura County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396505,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3558473,
+          37.7884969
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/bay-area-under-long-lasting-203935500.html",
+        "title": "Bay Area under long-lasting coastal flood advisory",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T20:39:35Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/bay-area-under-long-lasting-203935500.html",
+        "mention_text": "Bay Area",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco Bay Area, San Francisco, California, 94130, United States",
+        "osm_type": "region",
+        "osm_id": 2157162589,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/02/southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-under-a-coastal-flood-advisory-until-tuesday-afternoon/",
+        "title": "Southern Monterey Bay and Big Sur Coast and San Francisco County under a coastal flood advisory until Tuesday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T19:14:46Z",
+        "url": "https://www.eastbaytimes.com/2026/12/02/southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-under-a-coastal-flood-advisory-until-tuesday-afternoon/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.753822,
+          35.3145701
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318334538.html",
+        "title": "UPDATE: Kern County placed under a flood advisory early Tuesday evening",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T12:50:45Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318334538.html",
+        "mention_text": "Kern County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Kern County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396494,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.753822,
+          35.3145701
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercedsunstar.com/news/weather-news/article318334538.html",
+        "title": "UPDATE: Flood advisory for Kern County likely to expire at 9:45 p.m.",
+        "source": "Merced Sun-Star",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T05:59:06Z",
+        "url": "https://www.mercedsunstar.com/news/weather-news/article318334538.html",
+        "mention_text": "Kern County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Kern County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396494,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sgvtribune.com/2026/12/01/flood-advisory-affecting-los-angeles-county-until-tuesday-morning-triggered-by-significant-downpours/",
+        "title": "Flood advisory affecting Los Angeles County until Tuesday morning triggered by significant downpours",
+        "source": "San Gabriel Valley Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T10:56:24Z",
+        "url": "https://www.sgvtribune.com/2026/12/01/flood-advisory-affecting-los-angeles-county-until-tuesday-morning-triggered-by-significant-downpours/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/lists/sdsheriff/ChbF98YyG9fFoni8amFrk",
+        "title": "RT @NWSSanDiego: Flood Advisory for coastal San Diego County. A band of storms is training over coastal San Diego, leading to rates of 0.3-\u2026",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T15:29:54Z",
+        "url": "https://www.forth.news/lists/sdsheriff/ChbF98YyG9fFoni8amFrk",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/lists/sdsheriff/ChbF98YyG9fFoni8amFrk",
+        "title": "RT @NWSSanDiego: Flood Advisory for coastal San Diego County. A band of storms is training over coastal San Diego, leading to rates of 0.3-\u2026",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T15:29:54Z",
+        "url": "https://www.forth.news/lists/sdsheriff/ChbF98YyG9fFoni8amFrk",
+        "mention_text": "San Diego",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego, San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 253832,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.5457452,
+          33.2055626
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.facebook.com/sunstardavaonews/posts/davao-city-flood-advisory-dost-pagasa-has-issued-general-flood-advisory-no-3-for/1649000113934864/",
+        "title": "DAVAO CITY FLOOD ADVISORY DOST-PAGASA has issued General Flood Advisory No. 3 for Davao Region at 6 a.m. Thursday, December 3, 2026, following the presence of a Low Pressure Area (LPA) east of General Santos City. Light to moderate rains an",
+        "source": "Facebook",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T23:54:39Z",
+        "url": "https://www.facebook.com/sunstardavaonews/posts/davao-city-flood-advisory-dost-pagasa-has-issued-general-flood-advisory-no-3-for/1649000113934864/",
+        "mention_text": "Santos City",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Santos, 10th Alley, Riverside Circle, Tuscaloosa, Tuscaloosa County, Alabama, 35487, United States",
+        "osm_type": "restaurant",
+        "osm_id": 13768823949,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.731841,
+          35.1799752
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/stringershub-2556449/5042910989183-us-firefighters-rescue-driver-from-flooded-road-near-avila-beach-california",
+        "title": "US: Firefighters rescue driver from flooded road near Avila Beach, California",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T12:11:54Z",
+        "url": "https://www.newsbreak.com/stringershub-2556449/5042910989183-us-firefighters-rescue-driver-from-flooded-road-near-avila-beach-california",
+        "mention_text": "Avila Beach",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Avila Beach, San Luis Obispo County, California, 93424, United States",
+        "osm_type": "village",
+        "osm_id": 150939517,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/stringershub-2556449/5042910989183-us-firefighters-rescue-driver-from-flooded-road-near-avila-beach-california",
+        "title": "US: Firefighters rescue driver from flooded road near Avila Beach, California",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T12:11:54Z",
+        "url": "https://www.newsbreak.com/stringershub-2556449/5042910989183-us-firefighters-rescue-driver-from-flooded-road-near-avila-beach-california",
+        "mention_text": "California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/whas11-524556/5043969303315-man-rescued-after-trying-to-cross-flooded-road-using-e-scooter-in-san-diego",
+        "title": "Man rescued after trying to cross flooded road using e-scooter in San Diego",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T21:30:37Z",
+        "url": "https://www.newsbreak.com/whas11-524556/5043969303315-man-rescued-after-trying-to-cross-flooded-road-using-e-scooter-in-san-diego",
+        "mention_text": "San Diego",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego, San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 253832,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.timesnownews.com/world/us/us-news/california-flash-flood-evacuation-map-los-angeles-county-at-risk-from-life-threatening-flash-flooding-article-156590354",
+        "title": "California Flash Flood Evacuation Map: Los Angeles County At Risk From Life-Threatening Flash Flooding",
+        "source": "Times Now",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T18:21:32Z",
+        "url": "https://www.timesnownews.com/world/us/us-news/california-flash-flood-evacuation-map-los-angeles-county-at-risk-from-life-threatening-flash-flooding-article-156590354",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1220184/flood-advisory-affecting-angeles-until-tuesday-morning/",
+        "title": "Flood advisory affecting Los Angeles County until Tuesday morning triggered by significant downpours",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T08:56:46Z",
+        "url": "https://cedarnews.net/newstasks/1220184/flood-advisory-affecting-angeles-until-tuesday-morning/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2524943,
+          32.7825908
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/fox-5-san-diego-1589916/5042325611217-man-rides-surfboard-down-flooded-road-in-mission-beach",
+        "title": "Man rides surfboard down flooded road in Mission Beach",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T03:51:45Z",
+        "url": "https://www.newsbreak.com/fox-5-san-diego-1589916/5042325611217-man-rides-surfboard-down-flooded-road-in-mission-beach",
+        "mention_text": "Mission Beach",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Mission Beach, San Diego, San Diego County, California, 92109, United States",
+        "osm_type": "suburb",
+        "osm_id": 4837262062,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "title": "Coastal Flood Advisory Issued for California\u2019s Humboldt Bay as High Tide Threatens Roads",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T12:07:50Z",
+        "url": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "mention_text": "California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2095057,
+          40.7498484
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "title": "Coastal Flood Advisory Issued for California\u2019s Humboldt Bay as High Tide Threatens Roads",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T12:07:50Z",
+        "url": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "mention_text": "Humboldt Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Humboldt Bay, Spruce Point, Humboldt County, California, 95537, United States",
+        "osm_type": "bay",
+        "osm_id": 369163614,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2088339,
+          40.7408935
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "title": "Coastal Flood Advisory Issued for California\u2019s Humboldt Bay as High Tide Threatens Roads",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-29T12:07:50Z",
+        "url": "https://cedarnews.net/newstasks/1211583/coastal-flood-advisory-issued-for-californias-humboldt-bay-as-high-tide-threatens-roads/",
+        "mention_text": "s Humboldt Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Humboldt Bay Power Plant, King Salmon, Humboldt County, California, United States",
+        "osm_type": "industrial",
+        "osm_id": 1071143538,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4030376,
+          37.7887644
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbytesapp.com/news/world/atmospheric-river-threatens-northern-california-flood-advisory-through-5pm-sunday/tldr",
+        "title": "Atmospheric river threatens Northern California, flood advisory through 5pm Sunday",
+        "source": "NewsBytes",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-28T21:29:53Z",
+        "url": "https://www.newsbytesapp.com/news/world/atmospheric-river-threatens-northern-california-flood-advisory-through-5pm-sunday/tldr",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "First National Bank of Northern California, Post Street, Union Square, Financial District, San Francisco, California, 94104, United States",
+        "osm_type": "bank",
+        "osm_id": 32946665,
+        "run_at": "2026-12-03T06:23:16.377771+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-02T01:21:52.155394+00:00",
-    "total_features": 6322
+    "last_updated": "2026-12-03T06:23:16.410572+00:00",
+    "total_features": 6366
   }
 }
