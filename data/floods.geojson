@@ -166478,11 +166478,349 @@
         "osm_id": 151410570,
         "run_at": "2026-12-04T14:34:05.749053+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0677705,
+          38.9255299
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576",
+        "title": "Deadly flash flood wipes away villages in Nepal, Tibet",
+        "source": "DW.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T03:46:25Z",
+        "url": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576",
+        "mention_text": "Nepal",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Nepal, 2730, 34th Place Northwest, Massachusetts Avenue Heights, Northwest, Ward 3, Washington, District of Columbia, 20007, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 13436222580,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5235545,
+          28.4541775
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576",
+        "title": "Deadly flash flood wipes away villages in Nepal, Tibet",
+        "source": "DW.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T03:46:25Z",
+        "url": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576",
+        "mention_text": "Tibet",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Lake Tibet, Bay Hill, Orange County, Florida, United States",
+        "osm_type": "water",
+        "osm_id": 1121744,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.689423,
+          34.035591
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.malibucity.org/AlertCenter.aspx?AID=121-Flash-Flood-Warning-for-MalibuLA-Cou-3726",
+        "title": "Alert Center \u2022 12/1 \u2013 Flash Flood Warning for Malibu/LA Coun",
+        "source": "City of Malibu, CA",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T17:13:53Z",
+        "url": "https://www.malibucity.org/AlertCenter.aspx?AID=121-Flash-Flood-Warning-for-MalibuLA-Cou-3726",
+        "mention_text": "Malibu",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "administrative",
+        "osm_id": 3492156,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://beinsure.com/news/atlanta-weather-flash-flood-warning-severe-storms-ahead/",
+        "title": "Atlanta weather: Flash flood warning delays 1,080 flights as more severe storms ahead",
+        "source": "Beinsure",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T13:31:06Z",
+        "url": "https://beinsure.com/news/atlanta-weather-flash-flood-warning-severe-storms-ahead/",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.074141,
+          33.4484367
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.azcentral.com/story/weather/severe/2026/12/04/flash-flood-warning-issued-for-metro-phoenix/93094892007/",
+        "title": "Flash flood warning issued for metro Phoenix",
+        "source": "azcentral.com and The Arizona Republic",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T00:58:00Z",
+        "url": "https://www.azcentral.com/story/weather/severe/2026/12/04/flash-flood-warning-issued-for-metro-phoenix/93094892007/",
+        "mention_text": "Phoenix",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Phoenix, Maricopa County, Arizona, United States",
+        "osm_type": "administrative",
+        "osm_id": 111257,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/atlanta/news/rain-and-thunderstorms-expected-across-north-georgia-friday-with-stronger-system-sunday/",
+        "title": "Flash flood warning issued for Atlanta and surrounding communities, parts of I-75 shut down",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T11:32:00Z",
+        "url": "https://www.cbsnews.com/atlanta/news/rain-and-thunderstorms-expected-across-north-georgia-friday-with-stronger-system-sunday/",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wsbtv.com/news/local/georgia-flooding-live-updates/M7RMXBQMJNCXFMD3NMV447LDAM/",
+        "title": "LIVE UPDATES: Flash flood warnings expire for multiple metro Atlanta counties",
+        "source": "WSB-TV",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T20:44:39Z",
+        "url": "https://www.wsbtv.com/news/local/georgia-flooding-live-updates/M7RMXBQMJNCXFMD3NMV447LDAM/",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6175031,
+          45.4693103
+        ]
+      },
+      "properties": {
+        "article_id": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "title": "Flash Flood warning in Metro Atlanta: I-75 North shut down near Moores Mill Road- here are the counties un",
+        "source": "The Economic Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T19:11:04Z",
+        "url": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "mention_text": "Metro",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Metro, Multnomah County, Oregon, United States",
+        "osm_type": "special_district",
+        "osm_id": 11773800,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "title": "Flash Flood warning in Metro Atlanta: I-75 North shut down near Moores Mill Road- here are the counties un",
+        "source": "The Economic Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T19:11:04Z",
+        "url": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4457382,
+          33.8250542
+        ]
+      },
+      "properties": {
+        "article_id": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "title": "Flash Flood warning in Metro Atlanta: I-75 North shut down near Moores Mill Road- here are the counties un",
+        "source": "The Economic Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T19:11:04Z",
+        "url": "https://m.economictimes.com/world/us/flash-flood-warning-in-metro-atlanta-i-75-north-shut-down-near-moores-mill-road-here-are-the-counties-under-the-flash-flood-warning/articleshow/136464450.cms",
+        "mention_text": "near Moores Mill Road",
+        "flood_type": "flash_flood",
+        "confidence": 0.75,
+        "osm_display": "Moores Mill Road, Ridgewood Heights, Atlanta, Fulton County, Georgia, 30318, United States",
+        "osm_type": "tertiary",
+        "osm_id": 1050673889,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/live-updates-flash-flood-warning-173450190.html",
+        "title": "LIVE UPDATES: Flash flood warning in effect for multiple metro Atlanta counties",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T18:29:18Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/live-updates-flash-flood-warning-173450190.html",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.2398601,
+          31.1540772
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.limapagi.id/en/nws-flash-flood-forrest-county",
+        "title": "NWS Issues Flash Flood Warning for Forrest County Mississippi",
+        "source": "Limapagi",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T17:46:00Z",
+        "url": "https://www.limapagi.id/en/nws-flash-flood-forrest-county",
+        "mention_text": "Forrest County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Forrest County, Mississippi, United States",
+        "osm_type": "administrative",
+        "osm_id": 1832965,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.753822,
+          35.3145701
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318334538.html",
+        "title": "UPDATE: Flood advisory for Kern County likely to expire at 9:45 p.m.",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T05:59:06Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318334538.html",
+        "mention_text": "Kern County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Kern County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396494,
+        "run_at": "2026-12-05T15:25:54.172419+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-04T14:34:05.785570+00:00",
-    "total_features": 6403
+    "last_updated": "2026-12-05T15:25:54.208977+00:00",
+    "total_features": 6416
   }
 }
