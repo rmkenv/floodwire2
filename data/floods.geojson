@@ -166816,11 +166816,401 @@
         "osm_id": 396494,
         "run_at": "2026-12-05T15:25:54.172419+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1700668,
+          32.7169643
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sandiegouniontribune.com/2026/12/06/el-nino-is-just-getting-started-san-diegos-swift-water-rescue-team-is-primed-for-the-dangers/",
+        "title": "El Ni\u00f1o is just getting started. San Diego\u2019s swift water rescue teams are primed for the dangers.",
+        "source": "San Diego Union-Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T13:04:59Z",
+        "url": "https://www.sandiegouniontribune.com/2026/12/06/el-nino-is-just-getting-started-san-diegos-swift-water-rescue-team-is-primed-for-the-dangers/",
+        "mention_text": "San Diego\u2019s",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "San Diego, Grande Palm Court, The Grand at Santa Fe Place, Core\u2013Columbia, Downtown San Diego, San Diego, San Diego County, California, 92101, United States",
+        "osm_type": "station",
+        "osm_id": 6108409728,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0387408,
+          34.9475603
+        ]
+      },
+      "properties": {
+        "article_id": "https://desotocountynews.com/desoto-county-news/desoto-county-flash-flood-warning/",
+        "title": "Flash Flood Warning for North DeSoto County Until 9 a.m.",
+        "source": "DeSoto County News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T13:25:22Z",
+        "url": "https://desotocountynews.com/desoto-county-news/desoto-county-flash-flood-warning/",
+        "mention_text": "North DeSoto County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Kentwood North Park, 2622, Horn Lake, DeSoto County, Mississippi, 38637, United States",
+        "osm_type": "park",
+        "osm_id": 678450075,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7348497,
+          32.9715285
+        ]
+      },
+      "properties": {
+        "article_id": "https://desotocountynews.com/desoto-county-news/flash-flood-warnings-across-mississippi-as-sunday-storms-drop-heavy-rain/",
+        "title": "Flash Flood Warnings Across Mississippi as Sunday Storms Drop Heavy Rain",
+        "source": "DeSoto County News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T15:02:14Z",
+        "url": "https://desotocountynews.com/desoto-county-news/flash-flood-warnings-across-mississippi-as-sunday-storms-drop-heavy-rain/",
+        "mention_text": "Mississippi",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Mississippi, United States",
+        "osm_type": "administrative",
+        "osm_id": 161943,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5170536,
+          35.4729886
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-oklahoma-city-edmond-norman-tonight-until-845-pm-december-5",
+        "title": "Is there a flash flood warning in Oklahoma City tonight? Yes, until 8:45 p.m. for OKC and Edmond",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T01:28:00Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-oklahoma-city-edmond-norman-tonight-until-845-pm-december-5",
+        "mention_text": "Oklahoma City",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Oklahoma City, Oklahoma County, Oklahoma, United States",
+        "osm_type": "administrative",
+        "osm_id": 185048,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.2820081,
+          35.7730076
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wkrn.com/news/local-news/nashville-middle-tennessee-flash-flood-risks-this-weekend/",
+        "title": "Middle Tennessee faces flash flood risks this weekend",
+        "source": "WKRN News 2",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T13:19:17Z",
+        "url": "https://www.wkrn.com/news/local-news/nashville-middle-tennessee-flash-flood-risks-this-weekend/",
+        "mention_text": "Tennessee",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Tennessee, United States",
+        "osm_type": "administrative",
+        "osm_id": 161838,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8003641,
+          33.6797275
+        ]
+      },
+      "properties": {
+        "article_id": "https://riverheadlocal.com/2026/12/06/coastal-flood-advisory-issued-for-east-end-5-a-m-to-1-p-m-monday/",
+        "title": "Coastal flood advisory issued for East End 5 a.m. to 1 p.m. Monday",
+        "source": "RiverheadLOCAL",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T09:27:18Z",
+        "url": "https://riverheadlocal.com/2026/12/06/coastal-flood-advisory-issued-for-east-end-5-a-m-to-1-p-m-monday/",
+        "mention_text": "East End",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "East End, Scottsdale, Maricopa County, Arizona, 85255, United States",
+        "osm_type": "peak",
+        "osm_id": 359265329,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7907554,
+          41.1763139
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.syracuse.com/weather-alerts/2026/12/westchester-county-under-a-coastal-flood-advisory-monday.html",
+        "title": "Westchester County under a coastal flood advisory Monday",
+        "source": "Syracuse.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-06T08:42:00Z",
+        "url": "https://www.syracuse.com/weather-alerts/2026/12/westchester-county-under-a-coastal-flood-advisory-monday.html",
+        "mention_text": "Westchester County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Westchester County, New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 1838027,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318413735.html",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T18:24:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318413735.html",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318413735.html",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T18:24:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318413735.html",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercedsunstar.com/news/weather-news/article318413749.html",
+        "title": "Coastal flood advisory affecting Big Sur and San Francisco County until Thursday afternoon",
+        "source": "Merced Sun-Star",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T18:24:10Z",
+        "url": "https://www.mercedsunstar.com/news/weather-news/article318413749.html",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/05/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county/",
+        "title": "Coastal flood advisory for Southern Monterey Bay and Big Sur Coast and San Francisco County",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:10Z",
+        "url": "https://www.mercurynews.com/2026/12/05/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "title": "North Bay Interior Valleys and San Francisco Bay Shoreline under a coastal flood advisory until Thursday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:12Z",
+        "url": "https://www.eastbaytimes.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.137227,
+          37.6233187
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "title": "North Bay Interior Valleys and San Francisco Bay Shoreline under a coastal flood advisory until Thursday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:12Z",
+        "url": "https://www.eastbaytimes.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hayward Shoreline Interpretive Center, San Francisco Bay Trail, Hayward, Alameda County, California, 94545, United States",
+        "osm_type": "museum",
+        "osm_id": 104588017,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0833144,
+          34.8253019
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.modbee.com/news/weather-news/article318336939.html",
+        "title": "UPDATE: Riverside and San Bernardino counties under a flood advisory Tuesday evening",
+        "source": "Modesto Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T02:29:09Z",
+        "url": "https://www.modbee.com/news/weather-news/article318336939.html",
+        "mention_text": "San Bernardino",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Bernardino County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396509,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4030376,
+          37.7887644
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/11/24/coastal-flood-advisory-affecting-northern-california-until-wednesday-morning/",
+        "title": "Coastal flood advisory affecting Northern California until Wednesday morning",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-24T08:00:00Z",
+        "url": "https://www.mercurynews.com/2026/11/24/coastal-flood-advisory-affecting-northern-california-until-wednesday-morning/",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "First National Bank of Northern California, Post Street, Union Square, Financial District, San Francisco, California, 94104, United States",
+        "osm_type": "bank",
+        "osm_id": 32946665,
+        "run_at": "2026-12-06T15:26:57.786927+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-05T15:25:54.208977+00:00",
-    "total_features": 6416
+    "last_updated": "2026-12-06T15:26:57.821364+00:00",
+    "total_features": 6431
   }
 }
