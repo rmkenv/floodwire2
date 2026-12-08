@@ -168090,11 +168090,375 @@
         "osm_id": 104588017,
         "run_at": "2026-12-07T18:37:17.762456+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2062682,
+          33.9510011
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbs8.com/video/news/local/44-horses-rescued-after-flash-flood-in-southern-california/509-08472274-04f6-4a9b-95ba-1e4b47a35023",
+        "title": "44 Horses rescued after flash flood in Southern California",
+        "source": "cbs8.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T02:24:00Z",
+        "url": "https://www.cbs8.com/video/news/local/44-horses-rescued-after-flash-flood-in-southern-california/509-08472274-04f6-4a9b-95ba-1e4b47a35023",
+        "mention_text": "Southern California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Southern @ California, Southern Avenue, South Gate, Los Angeles County, California, 90280, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 11056179472,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3898151,
+          33.7544657
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-atlanta-today-december-4-which-counties-until-when-i-75",
+        "title": "Is the flash flood warning over in Atlanta? Yes, the threat ended Friday afternoon",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-04T17:57:44Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-atlanta-today-december-4-which-counties-until-when-i-75",
+        "mention_text": "Atlanta",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Atlanta, Fulton County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 119557,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4805684,
+          35.4849292
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318451678.html",
+        "title": "Coastal flood advisory affecting Hatteras Island until early Tuesday evening",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T13:59:09Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318451678.html",
+        "mention_text": "Hatteras Island",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hatteras Island, Rodanthe, Dare County, North Carolina, United States",
+        "osm_type": "island",
+        "osm_id": 1140928,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7893178,
+          32.182598
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318429023.html",
+        "title": "UPDATE: Flood advisory in place for Buncombe and Henderson counties until further notice",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T01:32:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318429023.html",
+        "mention_text": "Henderson",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Henderson County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839045,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kron4.com/weather/coastal-flood-advisory-in-effect-for-san-francisco-through-thursday/",
+        "title": "Coastal flood advisory in effect for San Francisco through Thursday",
+        "source": "KRON4",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-07T22:04:16Z",
+        "url": "https://www.kron4.com/weather/coastal-flood-advisory-in-effect-for-san-francisco-through-thursday/",
+        "mention_text": "San Francisco",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 111968,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5945204,
+          43.5220203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html",
+        "title": "Gaza: Fr. Romanelli appeals for help in face of Gaza flood emergency",
+        "source": "Vatican News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T15:13:29Z",
+        "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html",
+        "mention_text": "Gaza",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Gaza, Sanbornton, Belknap County, New Hampshire, 03269, United States",
+        "osm_type": "hamlet",
+        "osm_id": 158859213,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.9907823,
+          35.5456202
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318428403.html",
+        "title": "Haywood County placed under a flood advisory Sunday night triggered by excessive downpours",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-07T00:44:09Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318428403.html",
+        "mention_text": "Haywood County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Haywood County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528708,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.1335644,
+          34.235309
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318430230.html",
+        "title": "Flood advisory issued for Forsyth County until 1 a.m. Monday triggered by significant rain",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-07T03:53:05Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318430230.html",
+        "mention_text": "Forsyth County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Forsyth County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 1024740,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/05/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county/",
+        "title": "Coastal flood advisory for Southern Monterey Bay and Big Sur Coast and San Francisco County",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:10Z",
+        "url": "https://www.eastbaytimes.com/2026/12/05/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "title": "North Bay Interior Valleys and San Francisco Bay Shoreline under a coastal flood advisory until Thursday afternoon",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:12Z",
+        "url": "https://www.mercurynews.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "title": "North Bay Interior Valleys and San Francisco Bay Shoreline under a coastal flood advisory until Thursday afternoon",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-05T17:51:12Z",
+        "url": "https://www.mercurynews.com/2026/12/05/north-bay-interior-valleys-and-san-francisco-bay-shoreline-under-a-coastal-flood-advisory-until-thursday-afternoon/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dailynews.com/2026/12/01/flood-advisory-affecting-los-angeles-county-until-tuesday-morning-triggered-by-significant-downpours/",
+        "title": "Flood advisory affecting Los Angeles County until Tuesday morning triggered by significant downpours",
+        "source": "Los Angeles Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T08:10:40Z",
+        "url": "https://www.dailynews.com/2026/12/01/flood-advisory-affecting-los-angeles-county-until-tuesday-morning-triggered-by-significant-downpours/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/11/30/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-for-tuesday-and-wednesday/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline for Tuesday and Wednesday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T08:00:00Z",
+        "url": "https://www.mercurynews.com/2026/11/30/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-for-tuesday-and-wednesday/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/11/30/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-for-tuesday-and-wednesday/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline for Tuesday and Wednesday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T08:00:00Z",
+        "url": "https://www.mercurynews.com/2026/11/30/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-for-tuesday-and-wednesday/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-08T17:52:28.033368+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-07T18:37:17.800854+00:00",
-    "total_features": 6465
+    "last_updated": "2026-12-08T17:52:28.059525+00:00",
+    "total_features": 6479
   }
 }
