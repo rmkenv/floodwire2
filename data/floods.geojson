@@ -168454,11 +168454,271 @@
         "osm_id": 522277332,
         "run_at": "2026-12-08T17:52:28.033368+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1746933,
+          40.3270127
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whas11.com/article/news/local/indiana/church-holds-vigil-r-6-year-old-aunt-swept-away-by-flash-flood-indiana/417-e3b2f24b-6e14-410c-8dd4-9a186ad5b98d",
+        "title": "Church holds vigil for 6-year-old, aunt swept away by flash flood in Indiana",
+        "source": "WHAS11",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T04:29:00Z",
+        "url": "https://www.whas11.com/article/news/local/indiana/church-holds-vigil-r-6-year-old-aunt-swept-away-by-flash-flood-indiana/417-e3b2f24b-6e14-410c-8dd4-9a186ad5b98d",
+        "mention_text": "Indiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Indiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 161816,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.56894,
+          41.5794887
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.3newsnow.com/southwest-iowa/body-of-persia-man-who-went-missing-in-october-flash-flood-identified-by-harrison-county-authorities",
+        "title": "Body of Persia man who went missing in October flash flood identified by Harrison County authorities",
+        "source": "KMTV 3 News Now Omaha",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T20:21:00Z",
+        "url": "https://www.3newsnow.com/southwest-iowa/body-of-persia-man-who-went-missing-in-october-flash-flood-identified-by-harrison-county-authorities",
+        "mention_text": "Persia",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Persia, Washington Township, Harrison County, Iowa, United States",
+        "osm_type": "administrative",
+        "osm_id": 128476,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.3982158,
+          32.5233959
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.3newsnow.com/southwest-iowa/body-of-persia-man-who-went-missing-in-october-flash-flood-identified-by-harrison-county-authorities",
+        "title": "Body of Persia man who went missing in October flash flood identified by Harrison County authorities",
+        "source": "KMTV 3 News Now Omaha",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T20:21:00Z",
+        "url": "https://www.3newsnow.com/southwest-iowa/body-of-persia-man-who-went-missing-in-october-flash-flood-identified-by-harrison-county-authorities",
+        "mention_text": "Harrison County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Harrison County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839478,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1746933,
+          40.3270127
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whas11.com/video/news/local/indiana/vigil-held-for-6-year-old-aunt-swept-away-by-flash-flood-in-indiana/417-366b037b-14ed-4087-9f52-9262d3c022cd",
+        "title": "Vigil held for 6-year-old, aunt swept away by flash flood in Indiana",
+        "source": "WHAS11",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T13:05:00Z",
+        "url": "https://www.whas11.com/video/news/local/indiana/vigil-held-for-6-year-old-aunt-swept-away-by-flash-flood-in-indiana/417-366b037b-14ed-4087-9f52-9262d3c022cd",
+        "mention_text": "Indiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Indiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 161816,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.56894,
+          41.5794887
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.3newsnow.com/videos/southwest-iowa/persia-man-missing-in-october-flash-flood-identified-in-harrison-county",
+        "title": "Persia man missing in October flash flood identified in Harrison County",
+        "source": "KMTV 3 News Now Omaha",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T22:16:41Z",
+        "url": "https://www.3newsnow.com/videos/southwest-iowa/persia-man-missing-in-october-flash-flood-identified-in-harrison-county",
+        "mention_text": "Persia",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Persia, Washington Township, Harrison County, Iowa, United States",
+        "osm_type": "administrative",
+        "osm_id": 128476,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.3982158,
+          32.5233959
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.3newsnow.com/videos/southwest-iowa/persia-man-missing-in-october-flash-flood-identified-in-harrison-county",
+        "title": "Persia man missing in October flash flood identified in Harrison County",
+        "source": "KMTV 3 News Now Omaha",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T22:16:41Z",
+        "url": "https://www.3newsnow.com/videos/southwest-iowa/persia-man-missing-in-october-flash-flood-identified-in-harrison-county",
+        "mention_text": "Harrison County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Harrison County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839478,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.7537839,
+          44.2057083
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.brown.edu/news/2026-11-25/summer-thunderstorms-new-england-climate",
+        "title": "Study: Climate change driving increased summer thunderstorm activity, flash flood risk in New England",
+        "source": "Brown University",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-25T08:00:00Z",
+        "url": "https://www.brown.edu/news/2026-11-25/summer-thunderstorms-new-england-climate",
+        "mention_text": "New England",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New England, United States",
+        "osm_type": "region",
+        "osm_id": 9660059,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6495508,
+          37.7633081
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318474525.html",
+        "title": "Coastal flood advisory affecting Lowlands of Western Whatcom County and San Juan County",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T18:25:15Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318474525.html",
+        "mention_text": "San Juan County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Juan County, Colorado, 81433, United States",
+        "osm_type": "administrative",
+        "osm_id": 416522,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4805684,
+          35.4849292
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318451678.html",
+        "title": "Coastal flood advisory affecting Hatteras Island until early Tuesday evening",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-08T13:59:09Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318451678.html",
+        "mention_text": "Hatteras Island",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hatteras Island, Hatteras, Dare County, North Carolina, United States",
+        "osm_type": "island",
+        "osm_id": 1140928,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0833144,
+          34.8253019
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sbsun.com/2026/12/01/update-flood-advisory-active-for-san-bernardino-and-inyo-counties-tuesday-afternoon-caused-by-significant-downpours/",
+        "title": "Update: Flood advisory active for San Bernardino and Inyo counties Tuesday afternoon caused by significant downpours",
+        "source": "San Bernardino Sun",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T08:00:00Z",
+        "url": "https://www.sbsun.com/2026/12/01/update-flood-advisory-active-for-san-bernardino-and-inyo-counties-tuesday-afternoon-caused-by-significant-downpours/",
+        "mention_text": "San Bernardino",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Bernardino County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396509,
+        "run_at": "2026-12-09T20:10:58.347723+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-08T17:52:28.059525+00:00",
-    "total_features": 6479
+    "last_updated": "2026-12-09T20:10:58.380732+00:00",
+    "total_features": 6489
   }
 }
