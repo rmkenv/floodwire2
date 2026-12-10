@@ -168714,11 +168714,323 @@
         "osm_id": 396509,
         "run_at": "2026-12-09T20:10:58.347723+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0962787,
+          36.0980405
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.coconino.az.gov/CivicAlerts.asp?AID=3473",
+        "title": "Federal Economic Injury Disaster Loans available to businesses impacted by Grand Canyon flash flood",
+        "source": "Coconino.az.gov",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-10T10:05:48Z",
+        "url": "https://www.coconino.az.gov/CivicAlerts.asp?AID=3473",
+        "mention_text": "Grand Canyon",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Grand Canyon, Coconino County, Arizona, United States",
+        "osm_type": "valley",
+        "osm_id": 150980731,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.6057865,
+          33.5260293
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/stories/Chm99tgupt6wudwJSTD23",
+        "title": "Flash Flood Warning Lifts in Northern Mississippi, Watch Continues Until 6 PM",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-07T09:21:20Z",
+        "url": "https://www.forth.news/stories/Chm99tgupt6wudwJSTD23",
+        "mention_text": "Northern Mississippi",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Old Northern Grocery Cemetery, Montgomery County, Mississippi, United States",
+        "osm_type": "cemetery",
+        "osm_id": 1416213333,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8918781,
+          30.7424177
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ynetnews.com/environment/article/rykidswg7g",
+        "title": "Israel weather: Rain and cold continue, with flash flood risk in the south Saturday",
+        "source": "Ynetnews",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-10T04:22:53Z",
+        "url": "https://www.ynetnews.com/environment/article/rykidswg7g",
+        "mention_text": "Israel",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Israel, Polk County, Texas, United States",
+        "osm_type": "hamlet",
+        "osm_id": 151419583,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1746933,
+          40.3270127
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whas11.com/video/news/kentucky/church-holds-vigil-for-6-year-old-aunt-swept-away-by-flash-flood-in-indiana/417-c70600cd-bf08-402a-9c0b-e214fcb10116",
+        "title": "Church holds vigil for 6-year-old, aunt swept away by flash flood in Indiana",
+        "source": "WHAS11",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T21:03:00Z",
+        "url": "https://www.whas11.com/video/news/kentucky/church-holds-vigil-for-6-year-old-aunt-swept-away-by-flash-flood-in-indiana/417-c70600cd-bf08-402a-9c0b-e214fcb10116",
+        "mention_text": "Indiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Indiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 161816,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "article_id": "https://beinsure.com/news/san-francisco-announces-500k-flood-relief-grants-for-businesses/",
+        "title": "San Francisco announces $500K in flood relief grants for businesses",
+        "source": "Beinsure",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T23:06:18Z",
+        "url": "https://beinsure.com/news/san-francisco-announces-500k-flood-relief-grants-for-businesses/",
+        "mention_text": "San Francisco",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 111968,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318478793.html",
+        "title": "UPDATE: Coastal flood advisory issued for North Bay Interior Valleys until Thursday afternoon",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-10T06:09:05Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318478793.html",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/09/coastal-flood-advisory-affecting-north-bay-interior-valleys-until-thursday-afternoon/",
+        "title": "Coastal flood advisory affecting North Bay Interior Valleys until Thursday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T21:44:20Z",
+        "url": "https://www.eastbaytimes.com/2026/12/09/coastal-flood-advisory-affecting-north-bay-interior-valleys-until-thursday-afternoon/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6495508,
+          37.7633081
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.tri-cityherald.com/news/weather-news/article318474525.html",
+        "title": "Coastal flood advisory affecting Lowlands of Western Whatcom County and San Juan County",
+        "source": "Tri-City Herald",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T18:25:15Z",
+        "url": "https://www.tri-cityherald.com/news/weather-news/article318474525.html",
+        "mention_text": "San Juan County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Juan County, Colorado, 81433, United States",
+        "osm_type": "administrative",
+        "osm_id": 416522,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/09/coastal-flood-advisory-issued-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-wednesday-afternoon/",
+        "title": "Coastal flood advisory issued for Southern Monterey Bay and Big Sur Coast and San Francisco County Wednesday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T21:40:44Z",
+        "url": "https://www.eastbaytimes.com/2026/12/09/coastal-flood-advisory-issued-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-wednesday-afternoon/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.137227,
+          37.6233187
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318478789.html",
+        "title": "Coastal flood advisory previously issued for San Francisco Bay Shoreline will expire at 2 p.m.",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T22:20:09Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318478789.html",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hayward Shoreline Interpretive Center, San Francisco Bay Trail, Hayward, Alameda County, California, 94545, United States",
+        "osm_type": "museum",
+        "osm_id": 104588017,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/11/30/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-for-tuesday-and-wednesday/",
+        "title": "Coastal flood advisory for Southern Monterey Bay and Big Sur Coast and San Francisco County for Tuesday and Wednesday",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-30T08:00:00Z",
+        "url": "https://www.eastbaytimes.com/2026/11/30/coastal-flood-advisory-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-for-tuesday-and-wednesday/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5945204,
+          43.5220203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.heraldmalaysia.com/news/gaza-fr-romanelli-appeals-for-help-in-face-of-gaza-flood-emergency/93666/1",
+        "title": "Gaza: Fr. Romanelli appeals for help in face of Gaza flood emergency",
+        "source": "Herald Malaysia Online",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T08:11:39Z",
+        "url": "https://www.heraldmalaysia.com/news/gaza-fr-romanelli-appeals-for-help-in-face-of-gaza-flood-emergency/93666/1",
+        "mention_text": "Gaza",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Gaza, Sanbornton, Belknap County, New Hampshire, 03269, United States",
+        "osm_type": "hamlet",
+        "osm_id": 158859213,
+        "run_at": "2026-12-10T22:11:31.268137+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-09T20:10:58.380732+00:00",
-    "total_features": 6489
+    "last_updated": "2026-12-10T22:11:31.306961+00:00",
+    "total_features": 6501
   }
 }
