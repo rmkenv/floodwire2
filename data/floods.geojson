@@ -169026,11 +169026,141 @@
         "osm_id": 158859213,
         "run_at": "2026-12-10T22:11:31.268137+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to NYC, New Jersey and Connecticut",
+        "source": "FOX 5 New York",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:59Z",
+        "url": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "mention_text": "NYC",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 175905,
+        "run_at": "2026-12-11T23:05:10.293446+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4041622,
+          40.0757384
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to NYC, New Jersey and Connecticut",
+        "source": "FOX 5 New York",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:59Z",
+        "url": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "mention_text": "New Jersey",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 224951,
+        "run_at": "2026-12-11T23:05:10.293446+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7342163,
+          41.6500201
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to NYC, New Jersey and Connecticut",
+        "source": "FOX 5 New York",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:59Z",
+        "url": "https://www.fox5ny.com/news/storm-brings-1-2-inches-rain-flash-flood-risk-60s-nyc-new-jersey-connecticut",
+        "mention_text": "Connecticut",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Connecticut, United States",
+        "osm_type": "administrative",
+        "osm_id": 165794,
+        "run_at": "2026-12-11T23:05:10.293446+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://factcheck.afp.com/doc.afp.com.D9F83CQ",
+        "title": "Old video of flooded road misrepresented after historic California rainfall",
+        "source": "AFP Fact Check",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-10T22:04:31Z",
+        "url": "https://factcheck.afp.com/doc.afp.com.D9F83CQ",
+        "mention_text": "California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-11T23:05:10.293446+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/09/coastal-flood-advisory-issued-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-wednesday-afternoon/",
+        "title": "Coastal flood advisory issued for Southern Monterey Bay and Big Sur Coast and San Francisco County Wednesday afternoon",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-09T21:40:44Z",
+        "url": "https://www.mercurynews.com/2026/12/09/coastal-flood-advisory-issued-for-southern-monterey-bay-and-big-sur-coast-and-san-francisco-county-wednesday-afternoon/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-11T23:05:10.293446+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-10T22:11:31.306961+00:00",
-    "total_features": 6501
+    "last_updated": "2026-12-11T23:05:10.316443+00:00",
+    "total_features": 6506
   }
 }
