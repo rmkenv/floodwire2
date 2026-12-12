@@ -169156,11 +169156,245 @@
         "osm_id": 11066998506,
         "run_at": "2026-12-11T23:05:10.293446+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9382069,
+          39.5162401
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox5dc.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-dc-maryland-virginia",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to DC, Maryland and Virginia",
+        "source": "FOX 5 DC",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:55Z",
+        "url": "https://www.fox5dc.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-dc-maryland-virginia",
+        "mention_text": "Maryland",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Maryland, United States",
+        "osm_type": "administrative",
+        "osm_id": 162112,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4927721,
+          37.1232245
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox5dc.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-dc-maryland-virginia",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to DC, Maryland and Virginia",
+        "source": "FOX 5 DC",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:55Z",
+        "url": "https://www.fox5dc.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-dc-maryland-virginia",
+        "mention_text": "Virginia",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Virginia, United States",
+        "osm_type": "administrative",
+        "osm_id": 224042,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0962787,
+          36.0980405
+        ]
+      },
+      "properties": {
+        "article_id": "https://abc7news.com/post/grand-canyon-braces-more-storms-deadly-flash-flood-15-people-missing/19769062/",
+        "title": "Grand Canyon flooding: Family identifies Texas man among those killed in flash flood as rescuers search for missing",
+        "source": "ABC7 Bay Area",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-09-01T07:00:00Z",
+        "url": "https://abc7news.com/post/grand-canyon-braces-more-storms-deadly-flash-flood-15-people-missing/19769062/",
+        "mention_text": "Grand Canyon",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Grand Canyon, Coconino County, Arizona, United States",
+        "osm_type": "valley",
+        "osm_id": 150980731,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.5456116,
+          31.2638905
+        ]
+      },
+      "properties": {
+        "article_id": "https://abc7news.com/post/grand-canyon-braces-more-storms-deadly-flash-flood-15-people-missing/19769062/",
+        "title": "Grand Canyon flooding: Family identifies Texas man among those killed in flash flood as rescuers search for missing",
+        "source": "ABC7 Bay Area",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-09-01T07:00:00Z",
+        "url": "https://abc7news.com/post/grand-canyon-braces-more-storms-deadly-flash-flood-15-people-missing/19769062/",
+        "mention_text": "Texas",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 114690,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline until Tuesday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T19:14:54Z",
+        "url": "https://www.eastbaytimes.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline until Tuesday afternoon",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-02T19:14:54Z",
+        "url": "https://www.eastbaytimes.com/2026/12/02/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-tuesday-afternoon/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/11/26/coastal-flood-advisory-affecting-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-early-sunday-evening/",
+        "title": "Coastal flood advisory affecting North Bay Interior Valleys and San Francisco Bay Shoreline until early Sunday evening",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-26T08:00:00Z",
+        "url": "https://www.mercurynews.com/2026/11/26/coastal-flood-advisory-affecting-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-early-sunday-evening/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/11/26/coastal-flood-advisory-affecting-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-early-sunday-evening/",
+        "title": "Coastal flood advisory affecting North Bay Interior Valleys and San Francisco Bay Shoreline until early Sunday evening",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-26T08:00:00Z",
+        "url": "https://www.mercurynews.com/2026/11/26/coastal-flood-advisory-affecting-north-bay-interior-valleys-and-san-francisco-bay-shoreline-until-early-sunday-evening/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dailybreeze.com/2026/11/20/update-coastal-flood-advisory-issued-for-los-angeles-county-beaches-from-monday-to-wednesday/",
+        "title": "Update: Coastal flood advisory issued for Los Angeles County beaches from Monday to Wednesday",
+        "source": "Daily Breeze",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-11-20T08:00:00Z",
+        "url": "https://www.dailybreeze.com/2026/11/20/update-coastal-flood-advisory-issued-for-los-angeles-county-beaches-from-monday-to-wednesday/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-12T21:45:36.961103+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-11T23:05:10.316443+00:00",
-    "total_features": 6506
+    "last_updated": "2026-12-12T21:45:36.989705+00:00",
+    "total_features": 6515
   }
 }
