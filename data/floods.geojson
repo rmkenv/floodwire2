@@ -169494,11 +169494,921 @@
         "osm_id": 11066998506,
         "run_at": "2026-12-13T21:07:57.789596+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4627856,
+          40.1318041
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dispatch.com/story/weather/2026/12/14/weather-alert/93235395007/",
+        "title": "Flood warning issued for Licking County",
+        "source": "The Columbus Dispatch",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T20:50:00Z",
+        "url": "https://www.dispatch.com/story/weather/2026/12/14/weather-alert/93235395007/",
+        "mention_text": "Licking County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Licking County, Ohio, United States",
+        "osm_type": "administrative",
+        "osm_id": 178389,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6863808,
+          36.2228105
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318544436.html",
+        "title": "UPDATE: Flash flood warning previously issued for Watauga County will expire at 5:15 p.m.",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T23:09:04Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318544436.html",
+        "mention_text": "Watauga County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Watauga County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528754,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.272863,
+          37.8708393
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318544391.html",
+        "title": "UPDATE: Flash flood warning in place for Berkeley and Charleston counties Monday morning",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T14:43:08Z",
+        "url": "https://www.thestate.com/news/weather-news/article318544391.html",
+        "mention_text": "Berkeley",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Berkeley, Alameda County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 2833528,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9561147,
+          32.8210095
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318544391.html",
+        "title": "UPDATE: Flash flood warning in place for Berkeley and Charleston counties Monday morning",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T14:43:08Z",
+        "url": "https://www.thestate.com/news/weather-news/article318544391.html",
+        "mention_text": "Charleston",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Charleston, Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 194119,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2048343,
+          35.4278969
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.foxcarolina.com/2026/12/14/sirens-activated-lake-lure-dam-gates-open-raising-flash-flood-concerns-downstream/",
+        "title": "Sirens activated as Lake Lure dam gates open, raising flash flood concerns downstream",
+        "source": "FOX Carolina News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:41:00Z",
+        "url": "https://www.foxcarolina.com/2026/12/14/sirens-activated-lake-lure-dam-gates-open-raising-flash-flood-concerns-downstream/",
+        "mention_text": "Lake Lure",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Lake Lure, Rutherford County, North Carolina, 28746, United States",
+        "osm_type": "administrative",
+        "osm_id": 179763,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4639835,
+          27.7567667
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wusf.org/weather/2026-12-14/north-florida-severe-weather-timing-tornadoes-damaging-winds-and-flash-flood-risk",
+        "title": "North Florida severe weather timing; tornadoes, damaging winds and flash flood risk",
+        "source": "WUSF",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T06:47:00Z",
+        "url": "https://www.wusf.org/weather/2026-12-14/north-florida-severe-weather-timing-tornadoes-damaging-winds-and-flash-flood-risk",
+        "mention_text": "Florida",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 162050,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7893178,
+          32.182598
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318547383.html",
+        "title": "UPDATE: Flood warning issued for Henderson County until 3 a.m. Tuesday",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T20:59:12Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318547383.html",
+        "mention_text": "Henderson County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Henderson County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839045,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7385978,
+          33.7898432
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318549358.html",
+        "title": "Flash flood warning active for Wilkes County until Monday evening, says the NWS",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T18:01:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318549358.html",
+        "mention_text": "Wilkes County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Wilkes County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 1074323,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9561147,
+          32.8210095
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.postandcourier.com/charleston_sc/charleston-roads-closed-flash-flood/article_f0bc6cb6-0906-4024-8f1f-79504e052b6f.html",
+        "title": "Flooding closed several roads in downtown Charleston during flash flood warning",
+        "source": "Post and Courier",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T12:52:00Z",
+        "url": "https://www.postandcourier.com/charleston_sc/charleston-roads-closed-flash-flood/article_f0bc6cb6-0906-4024-8f1f-79504e052b6f.html",
+        "mention_text": "Charleston",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Charleston, Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 194119,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9561147,
+          32.8210095
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/flooding-closes-several-roads-downtown-125200706.html",
+        "title": "Flooding closes several roads in downtown Charleston. Flash flood warning in effect.",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T12:52:00Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/flooding-closes-several-roads-downtown-125200706.html",
+        "mention_text": "Charleston",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Charleston, Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 194119,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1529791,
+          36.1588017
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/flooding-closes-several-roads-downtown-125200706.html",
+        "title": "Flooding closes several roads in downtown Charleston. Flash flood warning in effect.",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T12:52:00Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/flooding-closes-several-roads-downtown-125200706.html",
+        "mention_text": "downtown Charleston",
+        "flood_type": "flash_flood",
+        "confidence": 0.75,
+        "osm_display": "East Charleston Boulevard, Meadows Village, Las Vegas, Clark County, Nevada, United States",
+        "osm_type": "construction",
+        "osm_id": 1506164191,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6869011,
+          35.6333866
+        ]
+      },
+      "properties": {
+        "article_id": "https://islandfreepress.org/outer-banks-news/coastal-flood-warning-issued-for-hatteras-and-ocracoke-islands-all-dare-county-schools-to-operate-remotely-monday/",
+        "title": "Coastal Flood Warning issued for Hatteras and Ocracoke islands; all Dare County Schools to operate remotely Monday",
+        "source": "Island Free Press",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-13T23:36:34Z",
+        "url": "https://islandfreepress.org/outer-banks-news/coastal-flood-warning-issued-for-hatteras-and-ocracoke-islands-all-dare-county-schools-to-operate-remotely-monday/",
+        "mention_text": "Dare County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Dare County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 1232267,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.8640346,
+          41.9048584
+        ]
+      },
+      "properties": {
+        "article_id": "https://toronto.citynews.ca/2026/12/13/flood-warning-issued-for-toronto-with-up-to-50-mm-of-rain-on-monday/",
+        "title": "Flood warning issued for Toronto with up to 50 mm of rain on Monday",
+        "source": "CityNews Toronto",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-13T22:34:00Z",
+        "url": "https://toronto.citynews.ca/2026/12/13/flood-warning-issued-for-toronto-with-up-to-50-mm-of-rain-on-monday/",
+        "mention_text": "Toronto",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Toronto, Liberty Township, Clinton County, Iowa, United States",
+        "osm_type": "administrative",
+        "osm_id": 128413,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3502834,
+          37.1801529
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318546566.html",
+        "title": "Flood advisory active for Alexander County until Monday afternoon, says the NWS",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T15:11:05Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318546566.html",
+        "mention_text": "Alexander County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Alexander County, Illinois, United States",
+        "osm_type": "administrative",
+        "osm_id": 1800890,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3984882,
+          34.851354
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.myrtlebeachonline.com/news/weather-news/article318544894.html",
+        "title": "UPDATE: Greenville and Spartanburg counties under a flood advisory until Monday afternoon",
+        "source": "Myrtle Beach Sun News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:23:04Z",
+        "url": "https://www.myrtlebeachonline.com/news/weather-news/article318544894.html",
+        "mention_text": "Greenville",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Greenville, Greenville County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 193989,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9320157,
+          34.9498007
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.myrtlebeachonline.com/news/weather-news/article318544894.html",
+        "title": "UPDATE: Greenville and Spartanburg counties under a flood advisory until Monday afternoon",
+        "source": "Myrtle Beach Sun News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:23:04Z",
+        "url": "https://www.myrtlebeachonline.com/news/weather-news/article318544894.html",
+        "mention_text": "Spartanburg",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Spartanburg, Spartanburg County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 193950,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318545026.html",
+        "title": "Western North Carolina placed under a flood advisory until Monday afternoon",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:35:01Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318545026.html",
+        "mention_text": "North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4639835,
+          27.7567667
+        ]
+      },
+      "properties": {
+        "article_id": "https://m.economictimes.com/world/us/weather-forecast-today-tornado-watch-flash-flood-warning-heavy-rainfall-snow-alert-for-florida-new-york-mississippi-other-parts-of-u-s-details-here/articleshow/136729224.cms",
+        "title": "Weather forecast today: Tornado watch, flash flood warning, heavy rainfall, snow alert for Florida, New Yo",
+        "source": "The Economic Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:09:38Z",
+        "url": "https://m.economictimes.com/world/us/weather-forecast-today-tornado-watch-flash-flood-warning-heavy-rainfall-snow-alert-for-florida-new-york-mississippi-other-parts-of-u-s-details-here/articleshow/136729224.cms",
+        "mention_text": "Florida",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 162050,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4943858,
+          42.0900239
+        ]
+      },
+      "properties": {
+        "article_id": "https://m.economictimes.com/world/us/weather-forecast-today-tornado-watch-flash-flood-warning-heavy-rainfall-snow-alert-for-florida-new-york-mississippi-other-parts-of-u-s-details-here/articleshow/136729224.cms",
+        "title": "Weather forecast today: Tornado watch, flash flood warning, heavy rainfall, snow alert for Florida, New Yo",
+        "source": "The Economic Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:09:38Z",
+        "url": "https://m.economictimes.com/world/us/weather-forecast-today-tornado-watch-flash-flood-warning-heavy-rainfall-snow-alert-for-florida-new-york-mississippi-other-parts-of-u-s-details-here/articleshow/136729224.cms",
+        "mention_text": "New Yo",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Village of Allegany / ohi\ua789yo\u02be, Town of Allegany, Cattaraugus County, New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 174927,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3984882,
+          34.851354
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318544894.html",
+        "title": "UPDATE: Greenville and Spartanburg counties under a flood advisory until Monday evening",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T19:11:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318544894.html",
+        "mention_text": "Greenville",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Greenville, Greenville County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 193989,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9320157,
+          34.9498007
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318544894.html",
+        "title": "UPDATE: Greenville and Spartanburg counties under a flood advisory until Monday evening",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T19:11:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318544894.html",
+        "mention_text": "Spartanburg",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Spartanburg, Spartanburg County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 193950,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7724889,
+          35.1982216
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318543456.html",
+        "title": "UPDATE: The current flood advisory for Transylvania County will be expiring at 3 p.m.",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T20:25:07Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318543456.html",
+        "mention_text": "Transylvania County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Transylvania County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528748,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3502834,
+          37.1801529
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.qcnews.com/news/u-s/north-carolina/alexander-county/roughly-two-inches-of-rain-prompt-flood-advisory-in-alexander-county/",
+        "title": "Roughly two inches of rain prompt flood advisory in Alexander County",
+        "source": "Queen City News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T16:31:40Z",
+        "url": "https://www.qcnews.com/news/u-s/north-carolina/alexander-county/roughly-two-inches-of-rain-prompt-flood-advisory-in-alexander-county/",
+        "mention_text": "Alexander County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Alexander County, Illinois, United States",
+        "osm_type": "administrative",
+        "osm_id": 1800890,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.2599081,
+          34.2189515
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318542855.html",
+        "title": "UPDATE: Flood advisory for Western North Carolina early Monday evening",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T20:57:08Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318542855.html",
+        "mention_text": "Western North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Western Drive, Bishopville, Lee County, South Carolina, 29010, United States",
+        "osm_type": "residential",
+        "osm_id": 12470936,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.1791849,
+          31.8390826
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318551039.html",
+        "title": "Flood advisory in place for Cherokee County until 1 a.m. Wednesday due to heavy rainfall",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T19:08:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318551039.html",
+        "mention_text": "Cherokee County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Cherokee County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839605,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.272863,
+          37.8708393
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318543807.html",
+        "title": "Flood advisory affecting Berkeley and Charleston counties until Monday morning",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T11:46:04Z",
+        "url": "https://www.thestate.com/news/weather-news/article318543807.html",
+        "mention_text": "Berkeley",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Berkeley, Alameda County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 2833528,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9561147,
+          32.8210095
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318543807.html",
+        "title": "Flood advisory affecting Berkeley and Charleston counties until Monday morning",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T11:46:04Z",
+        "url": "https://www.thestate.com/news/weather-news/article318543807.html",
+        "mention_text": "Charleston",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Charleston, Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 194119,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.1791849,
+          31.8390826
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318553445.html",
+        "title": "UPDATE: Flood advisory active for Cherokee County until 1 a.m. Wednesday",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T21:10:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318553445.html",
+        "mention_text": "Cherokee County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Cherokee County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839605,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8818627,
+          34.2751052
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318548027.html",
+        "title": "Flood advisory in place for New Hanover County Monday afternoon triggered by intense rain",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T16:49:03Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318548027.html",
+        "mention_text": "New Hanover County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "New Hanover County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528727,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318546566.html",
+        "title": "UPDATE: Flood advisory for North Carolina until early Tuesday morning",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T23:08:02Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318546566.html",
+        "mention_text": "North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7996814,
+          32.8152646
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318544046.html",
+        "title": "UPDATE: The flood advisory for Charleston County is anticipated to expire at 9:45 a.m.",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T15:09:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318544046.html",
+        "mention_text": "Charleston County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 1857000,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8818627,
+          34.2751052
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318548027.html",
+        "title": "UPDATE: The current flood advisory for New Hanover County will be expiring at 1:15 p.m.",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T18:46:09Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318548027.html",
+        "mention_text": "New Hanover County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "New Hanover County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528727,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5992372,
+          41.7962409
+        ]
+      },
+      "properties": {
+        "article_id": "https://patch.com/rhode-island/across-ri/rhode-island-high-wind-warning-coastal-flood-advisory",
+        "title": "Rhode Island High Wind Warning And Coastal Flood Advisory",
+        "source": "Patch",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T15:08:36Z",
+        "url": "https://patch.com/rhode-island/across-ri/rhode-island-high-wind-warning-coastal-flood-advisory",
+        "mention_text": "Rhode Island",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Rhode Island, United States",
+        "osm_type": "administrative",
+        "osm_id": 392915,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.heraldsun.com/news/weather-news/article318545026.html",
+        "title": "Western North Carolina placed under a flood advisory until Monday afternoon",
+        "source": "Durham Herald Sun",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T13:35:01Z",
+        "url": "https://www.heraldsun.com/news/weather-news/article318545026.html",
+        "mention_text": "North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9575983,
+          33.0482247
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thepaper.media/news/burke_county/breaking-news-voluntary-evacuation-issued-for-burke-county-campground-flood-advisory-in-effect/article_90017486-7238-4fab-b7da-46ab15831b96.html",
+        "title": "BREAKING NEWS: Voluntary evacuation issued for Burke County campground, flood advisory in effect",
+        "source": "https://www.thepaper.media/",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T20:25:00Z",
+        "url": "https://www.thepaper.media/news/burke_county/breaking-news-voluntary-evacuation-issued-for-burke-county-campground-flood-advisory-in-effect/article_90017486-7238-4fab-b7da-46ab15831b96.html",
+        "mention_text": "Burke County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Burke County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 416911,
+        "run_at": "2026-12-15T00:40:45.103591+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-13T21:07:57.816373+00:00",
-    "total_features": 6519
+    "last_updated": "2026-12-15T00:40:45.139592+00:00",
+    "total_features": 6554
   }
 }
