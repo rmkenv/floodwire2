@@ -171002,11 +171002,141 @@
         "osm_id": 1800890,
         "run_at": "2026-12-16T16:55:26.551147+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.714358,
+          39.4225192
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "title": "News - USACE, partners work to improve flash flood safety in Utah's canyons",
+        "source": "DVIDS",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-16T17:44:00Z",
+        "url": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "mention_text": "Utah",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Utah, United States",
+        "osm_type": "administrative",
+        "osm_id": 161993,
+        "run_at": "2026-12-17T12:34:00.729731+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.714358,
+          39.4225192
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/image/10161995/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "title": "USACE, partners work to improve flash flood safety in Utah's canyons [Image 2 of 2]",
+        "source": "DVIDS",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-16T17:12:00Z",
+        "url": "https://www.dvidshub.net/image/10161995/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "mention_text": "Utah",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Utah, United States",
+        "osm_type": "administrative",
+        "osm_id": 161993,
+        "run_at": "2026-12-17T12:34:00.729731+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.714358,
+          39.4225192
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/image/10161929/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "title": "USACE, partners work to improve flash flood safety in Utah's canyons [Image 6 of 6]",
+        "source": "DVIDS",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-16T16:54:00Z",
+        "url": "https://www.dvidshub.net/image/10161929/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+        "mention_text": "Utah",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Utah, United States",
+        "osm_type": "administrative",
+        "osm_id": 161993,
+        "run_at": "2026-12-17T12:34:00.729731+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7893178,
+          32.182598
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318542855.html",
+        "title": "UPDATE: Flood advisory for Buncombe and Henderson counties until Wednesday afternoon",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-15T18:01:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318542855.html",
+        "mention_text": "Henderson",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Henderson County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839045,
+        "run_at": "2026-12-17T12:34:00.729731+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7893178,
+          32.182598
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318585378.html",
+        "title": "Flood advisory issued for Buncombe and Henderson counties until Thursday morning",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-16T15:01:08Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318585378.html",
+        "mention_text": "Henderson",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Henderson County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839045,
+        "run_at": "2026-12-17T12:34:00.729731+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-16T16:55:26.581010+00:00",
-    "total_features": 6577
+    "last_updated": "2026-12-17T12:34:00.768253+00:00",
+    "total_features": 6582
   }
 }
