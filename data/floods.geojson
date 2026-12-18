@@ -171132,11 +171132,713 @@
         "osm_id": 1839045,
         "run_at": "2026-12-17T12:34:00.729731+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2233284,
+          30.705029
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.tri-cityherald.com/news/weather-news/article318617923.html",
+        "title": "Flood warning issued for Mason County for Friday - minor flooding is expected",
+        "source": "Tri-City Herald",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T06:34:07Z",
+        "url": "https://www.tri-cityherald.com/news/weather-news/article318617923.html",
+        "mention_text": "Mason County",
+        "flood_type": "unknown",
+        "confidence": 0.7,
+        "osm_display": "Mason County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1827124,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://wsvn.com/news/local/miami-dade/faa-ground-delay-issued-at-fll-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+        "title": "FAA: Ground delay issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
+        "source": "WSVN",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T17:05:30Z",
+        "url": "https://wsvn.com/news/local/miami-dade/faa-ground-delay-issued-at-fll-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.miamiherald.com/news/local/community/broward/article318607168.html",
+        "title": "Weather alert: Flash flood warnings for Broward and airport flights halted",
+        "source": "Miami Herald",
+        "outlet_city": "Miami",
+        "outlet_region": "Florida",
+        "published_at": "2026-12-17T17:57:00Z",
+        "url": "https://www.miamiherald.com/news/local/community/broward/article318607168.html",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.148379,
+          25.9812025
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.local10.com/video/news/local/2026/12/17/hallandale-beach-sees-flooding-issues-amid-flash-flood-warning/",
+        "title": "Hallandale Beach sees flooding issues amid flash flood warning",
+        "source": "WPLG Local 10",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T19:43:49Z",
+        "url": "https://www.local10.com/video/news/local/2026/12/17/hallandale-beach-sees-flooding-issues-amid-flash-flood-warning/",
+        "mention_text": "Hallandale Beach",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Hallandale Beach, Broward County, Florida, 33009, United States",
+        "osm_type": "administrative",
+        "osm_id": 1216727,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://wsvn.com/news/local/miami-dade/travelers-at-fll-face-hours-long-delays-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+        "title": "Travelers at FLL face hours-long delays due to thunderstorms; flash flood warning issued for parts of Broward",
+        "source": "WSVN",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T17:05:30Z",
+        "url": "https://wsvn.com/news/local/miami-dade/travelers-at-fll-face-hours-long-delays-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.local10.com/video/news/local/2026/12/17/flash-flood-warning-in-effect-for-parts-of-central-broward-county/",
+        "title": "Flash flood warning in effect for parts of central Broward County",
+        "source": "WPLG Local 10",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T17:42:25Z",
+        "url": "https://www.local10.com/video/news/local/2026/12/17/flash-flood-warning-in-effect-for-parts-of-central-broward-county/",
+        "mention_text": "Broward County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/",
+        "title": "FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
+        "source": "WSVN",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T17:05:30Z",
+        "url": "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/miami-herald-1592483/5076339695056-weather-alert-flash-flood-warnings-for-broward-and-airport-flights-halted",
+        "title": "Weather alert: Flash flood warnings for Broward and airport flights halted",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T18:27:32Z",
+        "url": "https://www.newsbreak.com/miami-herald-1592483/5076339695056-weather-alert-flash-flood-warnings-for-broward-and-airport-flights-halted",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4623642,
+          26.1598074
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-17-2026/",
+        "title": "Flash flood warning issued in Broward as heavy rain, storms roll across region",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T13:04:00Z",
+        "url": "https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-17-2026/",
+        "mention_text": "Broward",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210714,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1635262,
+          39.9527237
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to Philadelphia, New Jersey and Delaware",
+        "source": "FOX 29 Philadelphia",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:57Z",
+        "url": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "mention_text": "Philadelphia",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Philadelphia, Philadelphia County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 188022,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4041622,
+          40.0757384
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to Philadelphia, New Jersey and Delaware",
+        "source": "FOX 29 Philadelphia",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:57Z",
+        "url": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "mention_text": "New Jersey",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 224951,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4013315,
+          38.6920451
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "title": "Storm set to bring 1 to 2 inches of rain, flash flood risk and 60s to Philadelphia, New Jersey and Delaware",
+        "source": "FOX 29 Philadelphia",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-11T17:12:57Z",
+        "url": "https://www.fox29.com/news/storm-set-bring-1-2-inches-rain-flash-flood-risk-60s-philadelphia-new-jersey-delaware",
+        "mention_text": "Delaware",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Delaware, United States",
+        "osm_type": "administrative",
+        "osm_id": 162110,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.8067574,
+          34.0223324
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318610633.html",
+        "title": "UPDATE: Coastal flood advisory issued for Malibu Coast and Los Angeles for Monday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T02:34:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318610633.html",
+        "mention_text": "Malibu Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway, Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "trunk",
+        "osm_id": 74865595,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318610633.html",
+        "title": "UPDATE: Coastal flood advisory issued for Malibu Coast and Los Angeles for Monday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T02:34:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318610633.html",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.689423,
+          34.035591
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sgvtribune.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday",
+        "source": "San Gabriel Valley Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T00:11:55Z",
+        "url": "https://www.sgvtribune.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "mention_text": "Malibu",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "administrative",
+        "osm_id": 3492156,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sgvtribune.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday",
+        "source": "San Gabriel Valley Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T00:11:55Z",
+        "url": "https://www.sgvtribune.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318617220.html",
+        "title": "UPDATE: Coastal flood advisory for San Francisco County from Saturday to Wednesday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T04:56:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318617220.html",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.689423,
+          34.035591
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whittierdailynews.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday",
+        "source": "Whittier Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T22:32:25Z",
+        "url": "https://www.whittierdailynews.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "mention_text": "Malibu",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "administrative",
+        "osm_id": 3492156,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whittierdailynews.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday",
+        "source": "Whittier Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T22:32:25Z",
+        "url": "https://www.whittierdailynews.com/2026/12/17/malibu-and-los-angeles-county-beaches-under-a-coastal-flood-advisory-monday/",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6908566,
+          33.4657158
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/17/coastal-flood-advisory-affecting-orange-county-coast-monday-and-tuesday/",
+        "title": "Coastal flood advisory affecting Orange County Coast Monday and Tuesday",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T18:31:36Z",
+        "url": "https://www.ocregister.com/2026/12/17/coastal-flood-advisory-affecting-orange-county-coast-monday-and-tuesday/",
+        "mention_text": "Orange County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Orange County Creamery, 34255, Pacific Coast Highway, Toovunga, South Cove, Dana Point, Orange County, California, 92629, United States",
+        "osm_type": "ice_cream",
+        "osm_id": 13327327772,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-saturday-to-wednesday/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline from Saturday to Wednesday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T03:55:41Z",
+        "url": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-saturday-to-wednesday/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-saturday-to-wednesday/",
+        "title": "Coastal flood advisory issued for North Bay Interior Valleys and San Francisco Bay Shoreline from Saturday to Wednesday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T03:55:41Z",
+        "url": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-saturday-to-wednesday/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8854639,
+          33.759478
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-for-san-francisco-county-from-saturday-to-wednesday/",
+        "title": "Coastal flood advisory for San Francisco County from Saturday to Wednesday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T03:55:34Z",
+        "url": "https://www.mercurynews.com/2026/12/17/coastal-flood-advisory-for-san-francisco-county-from-saturday-to-wednesday/",
+        "mention_text": "San Francisco County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, Catron County, New Mexico, United States",
+        "osm_type": "peak",
+        "osm_id": 11066998506,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.689423,
+          34.035591
+        ]
+      },
+      "properties": {
+        "article_id": "https://t.co/9LCAxFGRCc",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday \u2013 Pasadena Star News",
+        "source": "Howl.Link",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T21:12:22Z",
+        "url": "https://t.co/9LCAxFGRCc",
+        "mention_text": "Malibu",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "administrative",
+        "osm_id": 3492156,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://t.co/9LCAxFGRCc",
+        "title": "Malibu and Los Angeles County Beaches under a coastal flood advisory Monday \u2013 Pasadena Star News",
+        "source": "Howl.Link",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-17T21:12:22Z",
+        "url": "https://t.co/9LCAxFGRCc",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3502834,
+          37.1801529
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/roughly-two-inches-rain-prompt-163140878.html",
+        "title": "Roughly two inches of rain prompt flood advisory in Alexander County",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T16:31:40Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/roughly-two-inches-rain-prompt-163140878.html",
+        "mention_text": "Alexander County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Alexander County, Illinois, United States",
+        "osm_type": "administrative",
+        "osm_id": 1800890,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2524943,
+          32.7825908
+        ]
+      },
+      "properties": {
+        "article_id": "https://fox5sandiego.com/video/man-rides-surfboard-down-flooded-road-in-mission-beach/12422101/",
+        "title": "Man rides surfboard down flooded road in Mission Beach",
+        "source": "fox5sandiego.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-01T08:00:00Z",
+        "url": "https://fox5sandiego.com/video/man-rides-surfboard-down-flooded-road-in-mission-beach/12422101/",
+        "mention_text": "Mission Beach",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Mission Beach, San Diego, San Diego County, California, 92109, United States",
+        "osm_type": "suburb",
+        "osm_id": 4837262062,
+        "run_at": "2026-12-18T12:12:53.283059+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-17T12:34:00.768253+00:00",
-    "total_features": 6582
+    "last_updated": "2026-12-18T12:12:53.307476+00:00",
+    "total_features": 6609
   }
 }
