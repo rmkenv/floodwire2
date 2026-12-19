@@ -171834,11 +171834,193 @@
         "osm_id": 4837262062,
         "run_at": "2026-12-18T12:12:53.283059+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1353006,
+          25.7929198
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/",
+        "title": "Flash flood warning issued for parts of Miami Beach",
+        "source": "WPLG Local 10",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-19T03:57:56Z",
+        "url": "https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/",
+        "mention_text": "Miami Beach",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Miami Beach, Miami-Dade County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 118856,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4989467,
+          25.6364246
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/miami/news/flash-flood-warning-miami-beach-friday-night-heavy-rain-coastal-miami-dade-next-weather/",
+        "title": "Flash Flood Warning issued for Miami-Dade as heavy Friday rain drenches the coast",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-19T04:13:00Z",
+        "url": "https://www.cbsnews.com/miami/news/flash-flood-warning-miami-beach-friday-night-heavy-rain-coastal-miami-dade-next-weather/",
+        "mention_text": "Miami-Dade",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Miami-Dade County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1210692,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1353006,
+          25.7929198
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.local10.com/video/weather/2026/12/18/miami-beach-under-flash-flood-warning-as-streets-flood-after-heavy-rain/",
+        "title": "- Miami Beach under flash flood warning as streets flood after heavy rain",
+        "source": "WPLG Local 10",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-19T03:57:56Z",
+        "url": "https://www.local10.com/video/weather/2026/12/18/miami-beach-under-flash-flood-warning-as-streets-flood-after-heavy-rain/",
+        "mention_text": "Miami Beach",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Miami Beach, Miami-Dade County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 118856,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1433786,
+          26.1223084
+        ]
+      },
+      "properties": {
+        "article_id": "https://hoodline.com/2026/12/fort-lauderdale-flash-flood-warning-thunderstorms-prompt-ground-stop-at-fll/",
+        "title": "Fort Lauderdale Flash Flood Warning; Thunderstorms Prompt Ground Stop at FLL",
+        "source": "Hoodline",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T13:41:54Z",
+        "url": "https://hoodline.com/2026/12/fort-lauderdale-flash-flood-warning-thunderstorms-prompt-ground-stop-at-fll/",
+        "mention_text": "Fort Lauderdale",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Fort Lauderdale, Broward County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 117955,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.674194,
+          45.5202471
+        ]
+      },
+      "properties": {
+        "article_id": "https://katu.com/news/local/forest-grove-fern-hill-road-flood-warning-lights-slated-to-go-live-mid-january-oregon-portland-traffic-alert-amber-public-safety-local-community",
+        "title": "Oft-flooded road of Portland suburb set to get a safety upgrade in January 2027",
+        "source": "KATU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T21:45:37Z",
+        "url": "https://katu.com/news/local/forest-grove-fern-hill-road-flood-warning-lights-slated-to-go-live-mid-january-oregon-portland-traffic-alert-amber-public-safety-local-community",
+        "mention_text": "Portland",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Portland, Multnomah County, Oregon, United States",
+        "osm_type": "administrative",
+        "osm_id": 186579,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbs8.com/video/weather/forecast/coastal-flood-advisory-in-effect-as-projected-high-waves-hit-san-diego-coastline/509-d11fb80c-f215-47c2-8feb-e84b47194026",
+        "title": "Coastal Flood Advisory in effect as projected high waves hit San Diego coastline",
+        "source": "cbs8.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T16:35:00Z",
+        "url": "https://www.cbs8.com/video/weather/forecast/coastal-flood-advisory-in-effect-as-projected-high-waves-hit-san-diego-coastline/509-d11fb80c-f215-47c2-8feb-e84b47194026",
+        "mention_text": "San Diego",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego, San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 253832,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9644242,
+          38.6404024
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/paso-robles-daily-news-500247/5078753091961-high-surf-warning-coastal-flood-advisory-for-slo-county-beaches-saturday",
+        "title": "High surf warning, coastal flood advisory for SLO County beaches Saturday",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T21:18:22Z",
+        "url": "https://www.newsbreak.com/paso-robles-daily-news-500247/5078753091961-high-surf-warning-coastal-flood-advisory-for-slo-county-beaches-saturday",
+        "mention_text": "SLO County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Salem-Leckrone Airport, Airport Road, Salem, Marion County, Illinois, 62881, United States",
+        "osm_type": "aerodrome",
+        "osm_id": 190665296,
+        "run_at": "2026-12-19T11:43:12.169038+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-18T12:12:53.307476+00:00",
-    "total_features": 6609
+    "last_updated": "2026-12-19T11:43:12.192320+00:00",
+    "total_features": 6616
   }
 }
