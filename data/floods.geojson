@@ -172016,11 +172016,219 @@
         "osm_id": 190665296,
         "run_at": "2026-12-19T11:43:12.169038+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1353006,
+          25.7929198
+        ]
+      },
+      "properties": {
+        "article_id": "https://hoodline.com/2026/12/miami-beach-flash-flood-warning-followed-rainfall-estimates-of-6-to-9-inches/",
+        "title": "Miami Beach Flash Flood Warning: Up to 9 Inches of Rain",
+        "source": "Hoodline",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-19T19:17:52Z",
+        "url": "https://hoodline.com/2026/12/miami-beach-flash-flood-warning-followed-rainfall-estimates-of-6-to-9-inches/",
+        "mention_text": "Miami Beach",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Miami Beach, Miami-Dade County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 118856,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318608740.html",
+        "title": "UPDATE: Coastal flood advisory active for San Diego County Coastal Areas",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-20T03:29:08Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318608740.html",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6713406,
+          -14.2386042
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.theolympian.com/news/weather-news/article318646973.html",
+        "title": "Eastern Strait of Juan de Fuca placed under a coastal flood advisory until Sunday midday",
+        "source": "The Olympian",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-20T10:06:06Z",
+        "url": "https://www.theolympian.com/news/weather-news/article318646973.html",
+        "mention_text": "Eastern Strait",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Vai\u02bbava Strait, Vatia, Vaifanua County, Eastern District, American Samoa, United States",
+        "osm_type": "strait",
+        "osm_id": 836511494,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.745748,
+          15.2174228
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318644840.html",
+        "title": "UPDATE: Coastal flood advisory issued for Northern Coastal Humboldt until Sunday morning",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-20T09:36:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318644840.html",
+        "mention_text": "Northern Coastal",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coastal Drive, Wireless Ridge, Navy Hill, Puerto Rico, Saipan Municipality, Northern Mariana Islands, 96950, United States",
+        "osm_type": "residential",
+        "osm_id": 24199777,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318617201.html",
+        "title": "Coastal flood advisory active for North Bay Interior Valleys and San Francisco Bay Shoreline",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T04:16:06Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318617201.html",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318617201.html",
+        "title": "Coastal flood advisory active for North Bay Interior Valleys and San Francisco Bay Shoreline",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-18T04:16:06Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318617201.html",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9955954,
+          34.937029
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.heraldonline.com/news/weather-news/article318544894.html",
+        "title": "UPDATE: The flood advisory for Spartanburg County is predicted to expire at 7:30 a.m.",
+        "source": "Rock Hill Herald",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-15T12:34:08Z",
+        "url": "https://www.heraldonline.com/news/weather-news/article318544894.html",
+        "mention_text": "Spartanburg County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Spartanburg County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 1357015,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.0482171,
+          35.6608869
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318544047.html",
+        "title": "Flood advisory for McDowell County until Monday afternoon caused by heavy rain",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T12:12:02Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318544047.html",
+        "mention_text": "McDowell County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "McDowell County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528721,
+        "run_at": "2026-12-20T11:51:10.696487+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-19T11:43:12.192320+00:00",
-    "total_features": 6616
+    "last_updated": "2026-12-20T11:51:10.730413+00:00",
+    "total_features": 6624
   }
 }
