@@ -172224,11 +172224,115 @@
         "osm_id": 2528721,
         "run_at": "2026-12-20T11:51:10.696487+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0350492,
+          38.9231797
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+        "title": "Ecuador flash flood leaves 19 dead in fishing town",
+        "source": "BBC",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T12:47:35Z",
+        "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+        "mention_text": "Ecuador",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Ecuador, 2535, 15th Street Northwest, Columbia Heights, Ward 1, Washington, District of Columbia, 20009, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 367142843,
+        "run_at": "2026-12-21T14:24:33.266811+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1050535,
+          46.9036141
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318654398.html",
+        "title": "Coastal flood advisory for Grays Harbor County Coast for Monday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-20T23:06:07Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318654398.html",
+        "mention_text": "Grays Harbor County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "U.S. Coast Guard - Station Grays Harbor, 1600, Westhaven, Westport, Grays Harbor County, Washington, 98595, United States",
+        "osm_type": "military",
+        "osm_id": 559404344,
+        "run_at": "2026-12-21T14:24:33.266811+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6713406,
+          -14.2386042
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318646973.html",
+        "title": "UPDATE: Coastal flood advisory in place for Eastern Strait of Juan de Fuca until Sunday midday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-20T18:02:08Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318646973.html",
+        "mention_text": "Eastern Strait",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Vai\u02bbava Strait, Vatia, Vaifanua County, Eastern District, American Samoa, United States",
+        "osm_type": "strait",
+        "osm_id": 836511494,
+        "run_at": "2026-12-21T14:24:33.266811+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318658669.html",
+        "title": "UPDATE: Coastal flood advisory for South Washington Coast until early Thursday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T06:34:06Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318658669.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-21T14:24:33.266811+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-20T11:51:10.730413+00:00",
-    "total_features": 6624
+    "last_updated": "2026-12-21T14:24:33.294692+00:00",
+    "total_features": 6628
   }
 }
