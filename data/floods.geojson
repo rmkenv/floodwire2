@@ -172328,11 +172328,531 @@
         "osm_id": 681314682,
         "run_at": "2026-12-21T14:24:33.266811+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0350492,
+          38.9231797
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
+        "title": "Ecuador: Town buried in mud after flash flood",
+        "source": "France 24",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T11:29:10Z",
+        "url": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
+        "mention_text": "Ecuador",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Ecuador, 2535, 15th Street Northwest, Columbia Heights, Ward 1, Washington, District of Columbia, 20009, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 367142843,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318678649.html",
+        "title": "Coastal flood warning issued for San Diego County Coastal Areas until Friday afternoon",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T08:28:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318678649.html",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0350492,
+          38.9231797
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/world/articles/hours-rain-unleash-flash-flood-235700641.html",
+        "title": "Hours of rain unleash flash flood that sweeps away homes and kills at least nine in Ecuador",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T23:57:00Z",
+        "url": "https://www.yahoo.com/news/world/articles/hours-rain-unleash-flash-flood-235700641.html",
+        "mention_text": "Ecuador",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Ecuador, 2535, 15th Street Northwest, Columbia Heights, Ward 1, Washington, District of Columbia, 20009, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 367142843,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0350492,
+          38.9231797
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.bbc.com/news/articles/c8y5542lpp35o",
+        "title": "Ecuador flash flood leaves 19 dead in fishing town",
+        "source": "BBC",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T12:47:35Z",
+        "url": "https://www.bbc.com/news/articles/c8y5542lpp35o",
+        "mention_text": "Ecuador",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Ecuador, 2535, 15th Street Northwest, Columbia Heights, Ward 1, Washington, District of Columbia, 20009, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 367142843,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/21/coastal-flood-warning-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-wednesday-to-saturday/",
+        "title": "Coastal flood warning issued for North Bay Interior Valleys and San Francisco Bay Shoreline from Wednesday to Saturday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T19:08:00Z",
+        "url": "https://www.mercurynews.com/2026/12/21/coastal-flood-warning-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-wednesday-to-saturday/",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.260982,
+          37.5235288
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/21/coastal-flood-warning-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-wednesday-to-saturday/",
+        "title": "Coastal flood warning issued for North Bay Interior Valleys and San Francisco Bay Shoreline from Wednesday to Saturday",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T19:08:00Z",
+        "url": "https://www.mercurynews.com/2026/12/21/coastal-flood-warning-issued-for-north-bay-interior-valleys-and-san-francisco-bay-shoreline-from-wednesday-to-saturday/",
+        "mention_text": "San Francisco Bay Shoreline",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Grand Bay Hotel San Francisco, Shoreline Drive, Redwood City, San Mateo County, California, 94064, United States",
+        "osm_type": "atm",
+        "osm_id": 522277332,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8935966,
+          34.0351727
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wect.com/video/2026/12/22/king-tide-flooding-could-affect-carolina-beach-during-christmas-week/",
+        "title": "King tide flooding could affect Carolina Beach during Christmas week",
+        "source": "WECT",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T22:22:00Z",
+        "url": "https://www.wect.com/video/2026/12/22/king-tide-flooding-could-affect-carolina-beach-during-christmas-week/",
+        "mention_text": "Carolina Beach",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Carolina Beach, New Hanover County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 176797,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8935966,
+          34.0351727
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wect.com/2026/12/21/king-tide-flooding-could-affect-carolina-beach-during-christmas-week/",
+        "title": "King tide flooding could affect Carolina Beach during Christmas week",
+        "source": "WECT",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T17:07:00Z",
+        "url": "https://www.wect.com/2026/12/21/king-tide-flooding-could-affect-carolina-beach-during-christmas-week/",
+        "mention_text": "Carolina Beach",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Carolina Beach, New Hanover County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 176797,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.540737,
+          47.6201461
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kfyrtv.com/2026/12/22/flooded-road-leaves-north-dakota-farmer-facing-long-difficult-detour/",
+        "title": "Flooded road leaves North Dakota farmer facing long, difficult detour",
+        "source": "KFYR-TV",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T00:42:00Z",
+        "url": "https://www.kfyrtv.com/2026/12/22/flooded-road-leaves-north-dakota-farmer-facing-long-difficult-detour/",
+        "mention_text": "North Dakota",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Dakota, United States",
+        "osm_type": "administrative",
+        "osm_id": 161653,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200715,
+          33.789777
+        ]
+      },
+      "properties": {
+        "article_id": "https://katu.com/news/local/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "title": "Flood advisory on Oregon Coast prompts safety warnings for whale, wave and tide watchers",
+        "source": "KATU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T02:53:20Z",
+        "url": "https://katu.com/news/local/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "mention_text": "Oregon Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway & Oregon, Pacific Coast Highway, Willowville, Long Beach, Los Angeles County, California, 90813, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 6356790321,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7212917,
+          40.8908468
+        ]
+      },
+      "properties": {
+        "article_id": "https://etvnews.com/articles/featured/carbon-county-approves-flood-emergency-declaration-after-1-8-million-in-damages/",
+        "title": "Carbon County approves flood emergency declaration after $1.8 million in damages",
+        "source": "ETV News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T11:13:02Z",
+        "url": "https://etvnews.com/articles/featured/carbon-county-approves-flood-emergency-declaration-after-1-8-million-in-damages/",
+        "mention_text": "Carbon County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Carbon County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 417786,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9001941,
+          32.4821843
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whittierdailynews.com/2026/12/21/catalina-santa-barbara-islands-under-a-coastal-flood-advisory-until-saturday-midday/",
+        "title": "Catalina/Santa Barbara Islands under a coastal flood advisory until Saturday midday",
+        "source": "Whittier Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T00:39:30Z",
+        "url": "https://www.whittierdailynews.com/2026/12/21/catalina-santa-barbara-islands-under-a-coastal-flood-advisory-until-saturday-midday/",
+        "mention_text": "Catalina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Catalina, Pima County, Arizona, United States",
+        "osm_type": "census",
+        "osm_id": 11180516,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.702667,
+          34.4221319
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whittierdailynews.com/2026/12/21/catalina-santa-barbara-islands-under-a-coastal-flood-advisory-until-saturday-midday/",
+        "title": "Catalina/Santa Barbara Islands under a coastal flood advisory until Saturday midday",
+        "source": "Whittier Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T00:39:30Z",
+        "url": "https://www.whittierdailynews.com/2026/12/21/catalina-santa-barbara-islands-under-a-coastal-flood-advisory-until-saturday-midday/",
+        "mention_text": "Santa Barbara",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Santa Barbara, Santa Barbara County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 112224,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.6749486,
+          33.3926893
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/21/flood-advisory-issued-for-delta-until-thursday-night/",
+        "title": "Flood advisory issued for Delta until Thursday night",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T17:46:40Z",
+        "url": "https://www.eastbaytimes.com/2026/12/21/flood-advisory-issued-for-delta-until-thursday-night/",
+        "mention_text": "Delta",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Delta County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839215,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.540737,
+          47.6201461
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kfyrtv.com/video/2026/12/22/flooded-road-leaves-north-dakota-farmer-facing-long-difficult-detour/",
+        "title": "Flooded road leaves North Dakota farmer facing long, difficult detour",
+        "source": "KFYR-TV",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T01:16:23Z",
+        "url": "https://www.kfyrtv.com/video/2026/12/22/flooded-road-leaves-north-dakota-farmer-facing-long-difficult-detour/",
+        "mention_text": "North Dakota",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Dakota, United States",
+        "osm_type": "administrative",
+        "osm_id": 161653,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200715,
+          33.789777
+        ]
+      },
+      "properties": {
+        "article_id": "https://katu.com/news/local/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers?photo=2",
+        "title": "Flood advisory on Oregon Coast prompts safety warnings for whale, wave and tide watchers",
+        "source": "KATU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T02:59:19Z",
+        "url": "https://katu.com/news/local/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers?photo=2",
+        "mention_text": "Oregon Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway & Oregon, Pacific Coast Highway, Willowville, Long Beach, Los Angeles County, California, 90813, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 6356790321,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318667757.html",
+        "title": "Northern California placed under a flood advisory until Thursday night",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T18:27:09Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318667757.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200715,
+          33.789777
+        ]
+      },
+      "properties": {
+        "article_id": "https://katu.com/news/local/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "title": "Flood advisory on Oregon Coast prompts safety warnings for whale, wave and tide watchers",
+        "source": "KATU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T01:22:47Z",
+        "url": "https://katu.com/news/local/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "mention_text": "Oregon Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway & Oregon, Pacific Coast Highway, Willowville, Long Beach, Los Angeles County, California, 90813, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 6356790321,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8192175,
+          30.7642828
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318542855.html",
+        "title": "UPDATE: Flood advisory issued for Polk County until Monday evening, says the NWS",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T22:20:10Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318542855.html",
+        "mention_text": "Polk County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Polk County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1841042,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.0192824,
+          44.931179
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318542045.html",
+        "title": "UPDATE: Coastal flood advisory issued for Southeast Coast until Monday afternoon",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-14T14:47:05Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318542045.html",
+        "mention_text": "Southeast Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Oregon Coast Highway, Taft, Lincoln City, Lincoln County, Oregon, 97367, United States",
+        "osm_type": "trunk",
+        "osm_id": 119209008,
+        "run_at": "2026-12-22T13:43:16.490656+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-21T14:24:33.294692+00:00",
-    "total_features": 6628
+    "last_updated": "2026-12-22T13:43:16.518759+00:00",
+    "total_features": 6648
   }
 }
