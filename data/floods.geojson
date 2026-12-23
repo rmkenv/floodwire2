@@ -172848,11 +172848,713 @@
         "osm_id": 119209008,
         "run_at": "2026-12-22T13:43:16.490656+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0629493,
+          29.9574657
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wdsu.com/article/flood-advisory-issued-for-new-orleans-and-surrounding-areas/74774249",
+        "title": "Flash Flood Warning Issued for New Orleans and Surrounding Areas",
+        "source": "WDSU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T03:22:00Z",
+        "url": "https://www.wdsu.com/article/flood-advisory-issued-for-new-orleans-and-surrounding-areas/74774249",
+        "mention_text": "New Orleans",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Orleans, Orleans Parish, Louisiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 131885,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.007126,
+          30.8703881
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wwltv.com/video/weather/weather-impact/flash-flood-warning-tornado-watch-in-effect-for-parts-of-southeast-louisiana-south-mississippi/289-57c33588-416c-41e5-8571-d015b438f251",
+        "title": "Flash Flood Warning, Tornado Watch in effect for parts of southeast Louisiana, south Mississippi",
+        "source": "WWLTV.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T04:10:04Z",
+        "url": "https://www.wwltv.com/video/weather/weather-impact/flash-flood-warning-tornado-watch-in-effect-for-parts-of-southeast-louisiana-south-mississippi/289-57c33588-416c-41e5-8571-d015b438f251",
+        "mention_text": "Louisiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Louisiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 224922,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7348497,
+          32.9715285
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wwltv.com/video/weather/weather-impact/flash-flood-warning-tornado-watch-in-effect-for-parts-of-southeast-louisiana-south-mississippi/289-57c33588-416c-41e5-8571-d015b438f251",
+        "title": "Flash Flood Warning, Tornado Watch in effect for parts of southeast Louisiana, south Mississippi",
+        "source": "WWLTV.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T04:10:04Z",
+        "url": "https://www.wwltv.com/video/weather/weather-impact/flash-flood-warning-tornado-watch-in-effect-for-parts-of-southeast-louisiana-south-mississippi/289-57c33588-416c-41e5-8571-d015b438f251",
+        "mention_text": "Mississippi",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Mississippi, United States",
+        "osm_type": "administrative",
+        "osm_id": 161943,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.0437509,
+          30.6913462
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "title": "Is there a flash flood warning in Mobile today? Yes, plus Baldwin County, the Pensacola area and Dothan",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T09:42:25Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "mention_text": "Mobile",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Mobile, Mobile County, Alabama, United States",
+        "osm_type": "administrative",
+        "osm_id": 254046,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2633216,
+          33.0869398
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "title": "Is there a flash flood warning in Mobile today? Yes, plus Baldwin County, the Pensacola area and Dothan",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T09:42:25Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "mention_text": "Baldwin County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Baldwin County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 1020678,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3934375,
+          31.2237285
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "title": "Is there a flash flood warning in Mobile today? Yes, plus Baldwin County, the Pensacola area and Dothan",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T09:42:25Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-mobile-baldwin-pensacola-dothan-today-december-23-until-when",
+        "mention_text": "Dothan",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Dothan, Houston County, Alabama, United States",
+        "osm_type": "administrative",
+        "osm_id": 110367,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.007126,
+          30.8703881
+        ]
+      },
+      "properties": {
+        "article_id": "https://aroundprague.cz/en/news/us/flash-flood-warning-heavy-rain-threatens-parts-of-louisiana-and-mississippi",
+        "title": "Flash Flood Warning: Heavy Rain Threatens Parts of Louisiana and Mississippi With 1 to 3 More Inches Early Wednesday",
+        "source": "Around Prague",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T06:52:16Z",
+        "url": "https://aroundprague.cz/en/news/us/flash-flood-warning-heavy-rain-threatens-parts-of-louisiana-and-mississippi",
+        "mention_text": "Louisiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Louisiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 224922,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7348497,
+          32.9715285
+        ]
+      },
+      "properties": {
+        "article_id": "https://aroundprague.cz/en/news/us/flash-flood-warning-heavy-rain-threatens-parts-of-louisiana-and-mississippi",
+        "title": "Flash Flood Warning: Heavy Rain Threatens Parts of Louisiana and Mississippi With 1 to 3 More Inches Early Wednesday",
+        "source": "Around Prague",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T06:52:16Z",
+        "url": "https://aroundprague.cz/en/news/us/flash-flood-warning-heavy-rain-threatens-parts-of-louisiana-and-mississippi",
+        "mention_text": "Mississippi",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Mississippi, United States",
+        "osm_type": "administrative",
+        "osm_id": 161943,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.10news.com/news/local-news/san-diego-news/coastal-flood-warning-issued-for-san-diego-county-as-king-tides-high-surf-threaten-beaches-and-bluffs",
+        "title": "Coastal flood warning issued for San Diego County as king tides, high surf threaten beaches and bluffs",
+        "source": "10News.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T00:28:00Z",
+        "url": "https://www.10news.com/news/local-news/san-diego-news/coastal-flood-warning-issued-for-san-diego-county-as-king-tides-high-surf-threaten-beaches-and-bluffs",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6908566,
+          33.4657158
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/23/update-coastal-flood-warning-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-until-friday-afternoon/",
+        "title": "Update: Coastal flood warning issued for Orange County Coast and San Diego County Coastal Areas until Friday afternoon",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T09:21:51Z",
+        "url": "https://www.ocregister.com/2026/12/23/update-coastal-flood-warning-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-until-friday-afternoon/",
+        "mention_text": "Orange County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Orange County Creamery, 34255, Pacific Coast Highway, Toovunga, South Cove, Dana Point, Orange County, California, 92629, United States",
+        "osm_type": "ice_cream",
+        "osm_id": 13327327772,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/23/update-coastal-flood-warning-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-until-friday-afternoon/",
+        "title": "Update: Coastal flood warning issued for Orange County Coast and San Diego County Coastal Areas until Friday afternoon",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T09:21:51Z",
+        "url": "https://www.ocregister.com/2026/12/23/update-coastal-flood-warning-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-until-friday-afternoon/",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.007126,
+          30.8703881
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wwltv.com/article/weather/weather-impact/flood-advisory-issued-for-parts-of-new-orleans-area/289-4d0655f9-6f70-422c-bcd2-929797c2a65a",
+        "title": "Severe storms prompt Tornado Watch, Flash Flood Warnings for parts of Louisiana and Mississippi",
+        "source": "WWLTV.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T05:37:18Z",
+        "url": "https://www.wwltv.com/article/weather/weather-impact/flood-advisory-issued-for-parts-of-new-orleans-area/289-4d0655f9-6f70-422c-bcd2-929797c2a65a",
+        "mention_text": "Louisiana",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Louisiana, United States",
+        "osm_type": "administrative",
+        "osm_id": 224922,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7348497,
+          32.9715285
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wwltv.com/article/weather/weather-impact/flood-advisory-issued-for-parts-of-new-orleans-area/289-4d0655f9-6f70-422c-bcd2-929797c2a65a",
+        "title": "Severe storms prompt Tornado Watch, Flash Flood Warnings for parts of Louisiana and Mississippi",
+        "source": "WWLTV.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T05:37:18Z",
+        "url": "https://www.wwltv.com/article/weather/weather-impact/flood-advisory-issued-for-parts-of-new-orleans-area/289-4d0655f9-6f70-422c-bcd2-929797c2a65a",
+        "mention_text": "Mississippi",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Mississippi, United States",
+        "osm_type": "administrative",
+        "osm_id": 161943,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3676974,
+          29.7589382
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.augustachronicle.com/story/news/environment/2026/12/22/augustas-christmas-forecast-calls-for-sunshine-but-heavy-rain-comes/93349096007/",
+        "title": "Augusta faces flash flood risk before sunny, chilly Christmas",
+        "source": "The Augusta Chronicle",
+        "outlet_city": "Houston",
+        "outlet_region": "Texas",
+        "published_at": "2026-12-22T18:10:00Z",
+        "url": "https://www.augustachronicle.com/story/news/environment/2026/12/22/augustas-christmas-forecast-calls-for-sunshine-but-heavy-rain-comes/93349096007/",
+        "mention_text": "Houston",
+        "flood_type": "flash_flood",
+        "confidence": 0.4,
+        "osm_display": "Houston, Harris County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 2688911,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.10news.com/videos/news/local-news/san-diego-news/coastal-flood-warning-issued-for-san-diego-county-as-king-tides-high-surf-threaten-beaches-and-bluffs",
+        "title": "Coastal flood warning issued for San Diego County as king tides, high surf threaten beaches and bluffs",
+        "source": "10News.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T00:15:39Z",
+        "url": "https://www.10news.com/videos/news/local-news/san-diego-news/coastal-flood-warning-issued-for-san-diego-county-as-king-tides-high-surf-threaten-beaches-and-bluffs",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0405192,
+          38.9131824
+        ]
+      },
+      "properties": {
+        "article_id": "https://reliefweb.int/report/rwanda/rwanda-flash-flood-dref-final-report-mdrrw025",
+        "title": "Rwanda Flash Flood - DREF Final Report (MDRRW025)",
+        "source": "ReliefWeb",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T00:44:10Z",
+        "url": "https://reliefweb.int/report/rwanda/rwanda-flash-flood-dref-final-report-mdrrw025",
+        "mention_text": "Rwanda",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Embassy of Rwanda, 1714, New Hampshire Avenue Northwest, Dupont Circle, Ward 2, Washington, District of Columbia, 20009, United States",
+        "osm_type": "diplomatic",
+        "osm_id": 66834798,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/coastal-flood-warning-issued-san-170253882.html",
+        "title": "Coastal flood warning issued for San Diego County coastal communities",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T17:02:53Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/coastal-flood-warning-issued-san-170253882.html",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.2169149,
+          30.421309
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.pnj.com/story/weather/2026/12/22/flood-watch-bin-pensacola-escambia-santa-rosa/93349118007/",
+        "title": "Flood watch begins at 6 p.m. as strong storms move into Pensacola area",
+        "source": "Pensacola News Journal",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T18:56:00Z",
+        "url": "https://www.pnj.com/story/weather/2026/12/22/flood-watch-bin-pensacola-escambia-santa-rosa/93349118007/",
+        "mention_text": "Pensacola",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pensacola, Escambia County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 119016,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.3120073,
+          41.3796719
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.limapagi.id/en/west-coast-king-tide-warning",
+        "title": "Coast Guard Warns of King Tide Flooding Along West Coast",
+        "source": "Limapagi",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T18:16:00Z",
+        "url": "https://www.limapagi.id/en/west-coast-king-tide-warning",
+        "mention_text": "West Coast",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "West Coast, Town of Goshen, Orange County, New York, United States",
+        "osm_type": "garden",
+        "osm_id": 1107357384,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.rustourismnews.com/2026/12/22/new-york-issues-christmas-flood-watch-as-heavy-rain-threatens-holiday-travel/",
+        "title": "New York Issues Christmas Flood Watch as Heavy Rain Threatens Holiday Travel",
+        "source": "Rus Tourism News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T22:16:50Z",
+        "url": "https://www.rustourismnews.com/2026/12/22/new-york-issues-christmas-flood-watch-as-heavy-rain-threatens-holiday-travel/",
+        "mention_text": "New York",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 175905,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5970308,
+          35.4804633
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318697170.html",
+        "title": "Coastal flood advisory affecting Eastern North Carolina until Friday morning",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T07:21:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318697170.html",
+        "mention_text": "Eastern North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Eastern Correctional Institution, 2821, NC 903, Maury, Greene County, North Carolina, 28554, United States",
+        "osm_type": "prison",
+        "osm_id": 1353026405,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1410774,
+          42.1823035
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.syracuse.com/weather-alerts/2026/12/lakeshore-flood-advisory-issued-for-erie-county-from-thursday-to-saturday.html",
+        "title": "Lakeshore flood advisory issued for Erie County from Thursday to Saturday",
+        "source": "Syracuse.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T08:52:00Z",
+        "url": "https://www.syracuse.com/weather-alerts/2026/12/lakeshore-flood-advisory-issued-for-erie-county-from-thursday-to-saturday.html",
+        "mention_text": "Erie County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Erie County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 416693,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7996814,
+          32.8152646
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318697060.html",
+        "title": "Coastal flood advisory for Coastal Colleton and Charleston County until Wednesday morning",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T06:47:06Z",
+        "url": "https://www.thestate.com/news/weather-news/article318697060.html",
+        "mention_text": "Charleston County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 1857000,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8406115,
+          33.5750235
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318697182.html",
+        "title": "Coastal flood advisory in place for Crystal Coast until early Friday morning",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T07:26:07Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318697182.html",
+        "mention_text": "Crystal Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Crystal Cove Historic District, Newport Coast, Newport Beach, Orange County, California, 92667, United States",
+        "osm_type": "park",
+        "osm_id": 358829997,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318692379.html",
+        "title": "Coastal flood advisory affecting South Washington Coast Wednesday and Thursday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T22:56:07Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318692379.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200715,
+          33.789777
+        ]
+      },
+      "properties": {
+        "article_id": "https://kval.com/news/local/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "title": "Flood advisory on Oregon Coast prompts safety warnings for whale, wave and tide watchers",
+        "source": "KVAL",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T05:54:09Z",
+        "url": "https://kval.com/news/local/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers",
+        "mention_text": "Oregon Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway & Oregon, Pacific Coast Highway, Willowville, Long Beach, Los Angeles County, California, 90813, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 6356790321,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200715,
+          33.789777
+        ]
+      },
+      "properties": {
+        "article_id": "https://katu.com/newsletter-daily/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers?photo=2",
+        "title": "Flood advisory on Oregon Coast prompts safety warnings for whale, wave and tide watchers",
+        "source": "KATU",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-22T15:46:43Z",
+        "url": "https://katu.com/newsletter-daily/gallery/flood-advisory-on-oregon-coast-prompts-safety-warnings-for-whale-wave-and-tide-watchers?photo=2",
+        "mention_text": "Oregon Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway & Oregon, Pacific Coast Highway, Willowville, Long Beach, Los Angeles County, California, 90813, United States",
+        "osm_type": "bus_stop",
+        "osm_id": 6356790321,
+        "run_at": "2026-12-23T13:17:42.455348+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-22T13:43:16.518759+00:00",
-    "total_features": 6648
+    "last_updated": "2026-12-23T13:17:42.486185+00:00",
+    "total_features": 6675
   }
 }
