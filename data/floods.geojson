@@ -175266,11 +175266,1623 @@
         "osm_id": 10817026016,
         "run_at": "2026-12-24T13:28:25.588753+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.8997734,
+          40.5997415
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318725939.html",
+        "title": "Flash flood warning issued for Humboldt County until Thursday night, says the NWS",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T02:58:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318725939.html",
+        "mention_text": "Humboldt County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Humboldt County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396458,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0994297,
+          40.8514971
+        ]
+      },
+      "properties": {
+        "article_id": "https://riverheadlocal.com/2026/12/24/flash-flood-warning-in-effect-until-6-p-m-for-riverhead-other-areas-of-long-island/",
+        "title": "Flash flood warning in effect until 6 p.m. for Riverhead, other areas of Long Island",
+        "source": "RiverheadLOCAL",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:49:23Z",
+        "url": "https://riverheadlocal.com/2026/12/24/flash-flood-warning-in-effect-until-6-p-m-for-riverhead-other-areas-of-long-island/",
+        "mention_text": "Long Island",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Long Island, New York, United States",
+        "osm_type": "island",
+        "osm_id": 3955977,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.7782375,
+          44.4694529
+        ]
+      },
+      "properties": {
+        "article_id": "https://wgme.com/news/local/flash-flood-warning-issued-for-oxford-county-christmas-eve-night",
+        "title": "Flash Flood Warning issued for Oxford County Christmas Eve night",
+        "source": "WGME",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T02:09:31Z",
+        "url": "https://wgme.com/news/local/flash-flood-warning-issued-for-oxford-county-christmas-eve-night",
+        "mention_text": "Oxford County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Oxford County, Maine, United States",
+        "osm_type": "administrative",
+        "osm_id": 2535184,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3558473,
+          37.7884969
+        ]
+      },
+      "properties": {
+        "article_id": "https://kmph.com/news/local/bay-area-coastal-flood-warning-issued-as-king-tides-near-records-and-storm-approaches",
+        "title": "Bay Area coastal flood warning issued as king tides near records and storm approaches",
+        "source": "KMPH Fox 26",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T01:50:12Z",
+        "url": "https://kmph.com/news/local/bay-area-coastal-flood-warning-issued-as-king-tides-near-records-and-storm-approaches",
+        "mention_text": "Bay Area",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco Bay Area, San Francisco, California, 94017, United States",
+        "osm_type": "region",
+        "osm_id": 2157162589,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.032366,
+          42.3788774
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.boston25news.com/news/local/flash-flood-warning-issued-parts-massachusetts/GKDHART4UNCIHH2B6TTTOMSWYM/",
+        "title": "Flash flood warning issued for parts of Massachusetts",
+        "source": "Boston 25 News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T22:14:20Z",
+        "url": "https://www.boston25news.com/news/local/flash-flood-warning-issued-parts-massachusetts/GKDHART4UNCIHH2B6TTTOMSWYM/",
+        "mention_text": "Massachusetts",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Massachusetts, United States",
+        "osm_type": "administrative",
+        "osm_id": 61315,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7342163,
+          41.6500201
+        ]
+      },
+      "properties": {
+        "article_id": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "title": "Flash Flood Warning: Parts of Connecticut, Maine and New Hampshire Face 1 to 3 More Inches of Rain Friday",
+        "source": "Around Prague",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T05:09:46Z",
+        "url": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "mention_text": "Connecticut",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Connecticut, United States",
+        "osm_type": "administrative",
+        "osm_id": 165794,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8590201,
+          45.709097
+        ]
+      },
+      "properties": {
+        "article_id": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "title": "Flash Flood Warning: Parts of Connecticut, Maine and New Hampshire Face 1 to 3 More Inches of Rain Friday",
+        "source": "Around Prague",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T05:09:46Z",
+        "url": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "mention_text": "Maine",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Maine, United States",
+        "osm_type": "administrative",
+        "osm_id": 63512,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1131076,
+          44.0444674
+        ]
+      },
+      "properties": {
+        "article_id": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "title": "Flash Flood Warning: Parts of Connecticut, Maine and New Hampshire Face 1 to 3 More Inches of Rain Friday",
+        "source": "Around Prague",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T05:09:46Z",
+        "url": "https://aroundprague.cz/en/news/us/flash-flood-warning-parts-of-connecticut-maine-and-new-hampshire-face-1-to-3",
+        "mention_text": "New Hampshire Face 1 to",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "North Face Circle, North Conway, Conway, Carroll County, New Hampshire, 03860, United States",
+        "osm_type": "residential",
+        "osm_id": 18810413,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2809332,
+          30.4380832
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.tallahassee.com/story/weather/2026/12/24/weather-alert/93372179007/",
+        "title": "Flood warning issued for Tallahassee area",
+        "source": "Tallahassee Democrat",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:22:00Z",
+        "url": "https://www.tallahassee.com/story/weather/2026/12/24/weather-alert/93372179007/",
+        "mention_text": "Tallahassee",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Tallahassee, Leon County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 119009,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6553992,
+          43.4849133
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.wmur.com/article/new-hampshire-christmas-eve-flash-flood-122426/74791597",
+        "title": "Alert weather: Flash flood warning issued for parts of northern New Hampshire",
+        "source": "WMUR",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T21:43:00Z",
+        "url": "https://www.wmur.com/article/new-hampshire-christmas-eve-flash-flood-122426/74791597",
+        "mention_text": "New Hampshire",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Hampshire, United States",
+        "osm_type": "administrative",
+        "osm_id": 67213,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8959525,
+          34.5294394
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318726041.html",
+        "title": "UPDATE: Flood warning issued for Pender County from Saturday and until further notice",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T03:59:05Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318726041.html",
+        "mention_text": "Pender County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pender County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528732,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3768021,
+          35.5285816
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318722763.html",
+        "title": "UPDATE: Flood warning issued for Johnston County until Saturday afternoon",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T03:34:04Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318722763.html",
+        "mention_text": "Johnston County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Johnston County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2528713,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5527467,
+          39.738331
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/stories/CiLz1B3z5cB8ZVLEAmkKa",
+        "title": "Heavy Rain Sparks Flash Flood Warnings Across Wilmington and Coastal North Carolina",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:52:00Z",
+        "url": "https://www.forth.news/stories/CiLz1B3z5cB8ZVLEAmkKa",
+        "mention_text": "Wilmington",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Wilmington, New Castle County, Delaware, United States",
+        "osm_type": "administrative",
+        "osm_id": 369472,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/stories/CiLz1B3z5cB8ZVLEAmkKa",
+        "title": "Heavy Rain Sparks Flash Flood Warnings Across Wilmington and Coastal North Carolina",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:52:00Z",
+        "url": "https://www.forth.news/stories/CiLz1B3z5cB8ZVLEAmkKa",
+        "mention_text": "North Carolina",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4114187,
+          36.9507552
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.13newsnow.com/video/weather/weather-impact/flash-flood-risk-across-hampton-roads/291-c5483748-2bbe-4b59-ac76-f0287f7c836d",
+        "title": "Flash flood risk across Hampton Roads",
+        "source": "13newsnow.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:17:00Z",
+        "url": "https://www.13newsnow.com/video/weather/weather-impact/flash-flood-risk-across-hampton-roads/291-c5483748-2bbe-4b59-ac76-f0287f7c836d",
+        "mention_text": "Hampton Roads",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Hampton Roads, Newport News, Isle of Wight County, Virginia, United States",
+        "osm_type": "bay",
+        "osm_id": 11497477,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9438572,
+          34.3609331
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestate.com/news/weather-news/article318726143.html",
+        "title": "Flood warning issued for Darlington and Florence counties from Friday to Monday",
+        "source": "The State",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T03:32:05Z",
+        "url": "https://www.thestate.com/news/weather-news/article318726143.html",
+        "mention_text": "Darlington",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Darlington County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 2532503,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4041622,
+          40.0757384
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/flash-flood-warnings-issued-5-153015816.html",
+        "title": "Flash flood warnings issued for 5 N.J. counties as powerful storm pounds state",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T01:44:00Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/flash-flood-warnings-issued-5-153015816.html",
+        "mention_text": "N.J.",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 224951,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318714775.html",
+        "title": "UPDATE: Eastern North Carolina under a flash flood warning Thursday morning",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T11:30:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318714775.html",
+        "mention_text": "North Carolina",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.0161205,
+          44.9292083
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318719571.html",
+        "title": "UPDATE: The flash flood warning for Southeast Coast is forecast to expire at 3:15 p.m.",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:37:08Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318719571.html",
+        "mention_text": "Southeast Coast",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Oregon Coast Highway, Taft, Lincoln City, Lincoln County, Oregon, 97367, United States",
+        "osm_type": "trunk",
+        "osm_id": 458933022,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.7782375,
+          44.4694529
+        ]
+      },
+      "properties": {
+        "article_id": "https://wgme.com/news/local/gallery/flash-flood-warning-issued-for-oxford-county-christmas-eve-night",
+        "title": "Flash Flood Warning issued for Oxford County Christmas Eve night",
+        "source": "WGME",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T23:07:39Z",
+        "url": "https://wgme.com/news/local/gallery/flash-flood-warning-issued-for-oxford-county-christmas-eve-night",
+        "mention_text": "Oxford County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Oxford County, Maine, United States",
+        "osm_type": "administrative",
+        "osm_id": 2535184,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9936096,
+          38.8884445
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/stories/CiLpr74pKbSrJQtY5Zybd",
+        "title": "Flash Flood Warning Extended to 3:15 PM in Southeast North Carolina as Heavy Rain Ends",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T15:56:00Z",
+        "url": "https://www.forth.news/stories/CiLpr74pKbSrJQtY5Zybd",
+        "mention_text": "Southeast North Carolina",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "North Carolina Avenue Southeast, Southeast, Capitol Hill, Ward 6, Washington, District of Columbia, 20003, United States",
+        "osm_type": "tertiary",
+        "osm_id": 237100955,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4013315,
+          38.6920451
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.syracuse.com/weather-alerts/2026/12/flood-warning-issued-for-delaware-and-sullivan-counties-until-friday-evening-minor-flooding-is-antic.html",
+        "title": "Flood warning issued for Delaware and Sullivan counties until Friday evening \u2014 minor flooding is anticipated",
+        "source": "Syracuse.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T19:42:00Z",
+        "url": "https://www.syracuse.com/weather-alerts/2026/12/flood-warning-issued-for-delaware-and-sullivan-counties-until-friday-evening-minor-flooding-is-antic.html",
+        "mention_text": "Delaware",
+        "flood_type": "unknown",
+        "confidence": 0.7,
+        "osm_display": "Delaware, United States",
+        "osm_type": "administrative",
+        "osm_id": 162110,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7342163,
+          41.6500201
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ctinsider.com/weather/article/ct-christmas-eve-storm-phone-alert-flash-flooding-22596435.php",
+        "title": "Flash flood alerts warn Connecticut residents of 'dangerous and life-threatening\u2019 conditions",
+        "source": "CT Insider",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T14:27:33Z",
+        "url": "https://www.ctinsider.com/weather/article/ct-christmas-eve-storm-phone-alert-flash-flooding-22596435.php",
+        "mention_text": "Connecticut",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Connecticut, United States",
+        "osm_type": "administrative",
+        "osm_id": 165794,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7342163,
+          41.6500201
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ctinsider.com/weather/article/connecticut-christmas-eve-storm-forecast-22596389.php",
+        "title": "Connecticut Christmas Eve storm intensifies with flash flood risk, possible major river flooding",
+        "source": "CT Insider",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T18:27:28Z",
+        "url": "https://www.ctinsider.com/weather/article/connecticut-christmas-eve-storm-forecast-22596389.php",
+        "mention_text": "Connecticut",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Connecticut, United States",
+        "osm_type": "administrative",
+        "osm_id": 165794,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8590201,
+          45.709097
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/?link-source=announcement-bar",
+        "title": "Christmas Eve storm descends on Maine with flash flood warning and high winds",
+        "source": "Sun Journal",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:28:14Z",
+        "url": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/?link-source=announcement-bar",
+        "mention_text": "Maine",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Maine, United States",
+        "osm_type": "administrative",
+        "osm_id": 63512,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7342163,
+          41.6500201
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/connecticut-power-outages-eversource-flash-flood-warning-christmas-eve-storm",
+        "title": "How many Eversource customers are without power in Connecticut? Over 17,000 as flash flood warnings hit",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T15:30:45Z",
+        "url": "https://www.nacionale.com/en/articles/connecticut-power-outages-eversource-flash-flood-warning-christmas-eve-storm",
+        "mention_text": "Connecticut",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Connecticut, United States",
+        "osm_type": "administrative",
+        "osm_id": 165794,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8449946,
+          43.1561681
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/newyork/news/weather-nyc-nj-ct-christmas-eve-storm-2026/",
+        "title": "Flash flood warning issued for parts of N.Y., N.J. due to heavy rain, gusty winds",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T17:40:00Z",
+        "url": "https://www.cbsnews.com/newyork/news/weather-nyc-nj-ct-christmas-eve-storm-2026/",
+        "mention_text": "N.Y.",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 61320,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4041622,
+          40.0757384
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/newyork/news/weather-nyc-nj-ct-christmas-eve-storm-2026/",
+        "title": "Flash flood warning issued for parts of N.Y., N.J. due to heavy rain, gusty winds",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T17:40:00Z",
+        "url": "https://www.cbsnews.com/newyork/news/weather-nyc-nj-ct-christmas-eve-storm-2026/",
+        "mention_text": "N.J.",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 224951,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0357266,
+          41.1519319
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.syracuse.com/weather-alerts/2026/12/update-orange-and-rockland-counties-under-a-flood-warning-until-saturday-morning-minor-flooding-is-p.html",
+        "title": "Update: Flood warning issued for Orange and Rockland counties until Saturday afternoon",
+        "source": "Syracuse.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T10:27:00Z",
+        "url": "https://www.syracuse.com/weather-alerts/2026/12/update-orange-and-rockland-counties-under-a-flood-warning-until-saturday-morning-minor-flooding-is-p.html",
+        "mention_text": "Rockland",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Rockland County, New York, United States",
+        "osm_type": "administrative",
+        "osm_id": 1835363,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2277971,
+          40.6936632
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.skooknews.com/2026/12/flood-warning-issued-for-schuylkill.html",
+        "title": "Flood Warning Issued for Schuylkill County",
+        "source": "Skook News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T14:59:00Z",
+        "url": "https://www.skooknews.com/2026/12/flood-warning-issued-for-schuylkill.html",
+        "mention_text": "Schuylkill County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Schuylkill County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 417771,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3558473,
+          37.7884969
+        ]
+      },
+      "properties": {
+        "article_id": "https://kmph.com/news/local/gallery/bay-area-coastal-flood-warning-issued-as-king-tides-near-records-and-storm-approaches",
+        "title": "Bay Area coastal flood warning issued as king tides near records and storm approaches",
+        "source": "kmph.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:30:53Z",
+        "url": "https://kmph.com/news/local/gallery/bay-area-coastal-flood-warning-issued-as-king-tides-near-records-and-storm-approaches",
+        "mention_text": "Bay Area",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco Bay Area, San Francisco, California, 94017, United States",
+        "osm_type": "region",
+        "osm_id": 2157162589,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1263909,
+          40.3451668
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.phillyburbs.com/story/weather/severe/2026/12/24/will-it-rain-on-christmas-in-bucks-county-philly-holiday-forecast/93370537007/",
+        "title": "Bucks County under flood warning as Christmas Eve storm hits",
+        "source": "PhillyBurbs",
+        "outlet_city": "Philadelphia",
+        "outlet_region": "Pennsylvania",
+        "published_at": "2026-12-24T18:53:00Z",
+        "url": "https://www.phillyburbs.com/story/weather/severe/2026/12/24/will-it-rain-on-christmas-in-bucks-county-philly-holiday-forecast/93370537007/",
+        "mention_text": "Bucks County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Bucks County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 417843,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1671114,
+          40.2932319
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.tapinto.net/towns/neptune-and-neptune-city/sections/weather/articles/updated-neptune-neptune-city-residents-on-12-24-flood-warning-issued-for-monmouth-county",
+        "title": "UPDATED Neptune/Neptune City Residents on 12/24: Flood Warning Issued for Monmouth County",
+        "source": "TAPinto",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T13:24:15Z",
+        "url": "https://www.tapinto.net/towns/neptune-and-neptune-city/sections/weather/articles/updated-neptune-neptune-city-residents-on-12-24-flood-warning-issued-for-monmouth-county",
+        "mention_text": "Monmouth County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Monmouth County, New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 961390,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2512895,
+          45.0157576
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/videos/heavy-wind-rain-whipping-northeast-155543977.html",
+        "title": "Heavy wind and rain whipping through the Northeast as Christmas Eve flash flood threat mounts",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T15:55:43Z",
+        "url": "https://www.yahoo.com/news/videos/heavy-wind-rain-whipping-northeast-155543977.html",
+        "mention_text": "Northeast",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Northeast, Minneapolis, Hennepin County, Minnesota, United States",
+        "osm_type": "administrative",
+        "osm_id": 20599855,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5762507,
+          39.2788685
+        ]
+      },
+      "properties": {
+        "article_id": "https://deeparrival.com/news/ocean-city-salisbury-maryland-flash-flood-us-50-december-24-2026/",
+        "title": "Ocean City Flash Flood: Route 12 Water and US 50 Travel Risk",
+        "source": "https://deeparrival.com/",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:43:00Z",
+        "url": "https://deeparrival.com/news/ocean-city-salisbury-maryland-flash-flood-us-50-december-24-2026/",
+        "mention_text": "Ocean City",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Ocean City, Cape May County, New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 170430,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.330062,
+          47.6038321
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox13seattle.com/video/fmc-26zlc6adq4kiz4d8",
+        "title": "Residents in Seattle's South Park neighborhood brace for expected king tide flooding",
+        "source": "FOX 13 Seattle",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T00:21:15Z",
+        "url": "https://www.fox13seattle.com/video/fmc-26zlc6adq4kiz4d8",
+        "mention_text": "Seattle",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Seattle, King County, Washington, United States",
+        "osm_type": "administrative",
+        "osm_id": 237385,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1291968,
+          32.7244659
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox13seattle.com/video/fmc-26zlc6adq4kiz4d8",
+        "title": "Residents in Seattle's South Park neighborhood brace for expected king tide flooding",
+        "source": "FOX 13 Seattle",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T00:21:15Z",
+        "url": "https://www.fox13seattle.com/video/fmc-26zlc6adq4kiz4d8",
+        "mention_text": "South Park",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "South Park, Golden Hill, San Diego, San Diego County, California, 92102, United States",
+        "osm_type": "quarter",
+        "osm_id": 150981667,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0765909,
+          42.3510315
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.timescolonist.com/local-news/its-a-mess-bc-holiday-travel-disrupted-by-severe-weather-13168675",
+        "title": "Coastal flooding statement issued for all of B.C.'s coast as storm surge hits",
+        "source": "Times Colonist",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T08:05:36Z",
+        "url": "https://www.timescolonist.com/local-news/its-a-mess-bc-holiday-travel-disrupted-by-severe-weather-13168675",
+        "mention_text": "B.C.",
+        "flood_type": "unknown",
+        "confidence": 0.7,
+        "osm_display": "Block C, Back Bay, Boston, Suffolk County, Massachusetts, 02116, United States",
+        "osm_type": "commercial",
+        "osm_id": 688996676,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1162104,
+          46.8886789
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1335262/coastal-flood-warning-issued-for-grays-harbor-county-coast-washington/",
+        "title": "Coastal flood warning updated for Grays Harbor County Coast, Washington",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:48:05Z",
+        "url": "https://cedarnews.net/newstasks/1335262/coastal-flood-warning-issued-for-grays-harbor-county-coast-washington/",
+        "mention_text": "Grays Harbor County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Westport Coast Guard Recreation Park, 1010, Westport, Grays Harbor County, Washington, 98595, United States",
+        "osm_type": "military",
+        "osm_id": 559675719,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0363849,
+          38.8950982
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1335262/coastal-flood-warning-issued-for-grays-harbor-county-coast-washington/",
+        "title": "Coastal flood warning updated for Grays Harbor County Coast, Washington",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:48:05Z",
+        "url": "https://cedarnews.net/newstasks/1335262/coastal-flood-warning-issued-for-grays-harbor-county-coast-washington/",
+        "mention_text": "Washington",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Washington, District of Columbia, United States",
+        "osm_type": "city",
+        "osm_id": 5396194,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.whittierdailynews.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "title": "Coastal flood advisory affecting Los Angeles County beaches until Saturday midday",
+        "source": "Whittier Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T07:14:46Z",
+        "url": "https://www.whittierdailynews.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9575983,
+          33.0482247
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318709290.html",
+        "title": "UPDATE: Flood advisory active for Burke County until Thursday evening",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T19:49:07Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318709290.html",
+        "mention_text": "Burke County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Burke County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 416911,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9001941,
+          32.4821843
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "title": "UPDATE: Coastal flood advisory affecting Catalina and Santa Barbara Islands until Saturday midday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:00:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "mention_text": "Catalina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Catalina, Pima County, Arizona, United States",
+        "osm_type": "census",
+        "osm_id": 11180516,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.702667,
+          34.4221319
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "title": "UPDATE: Coastal flood advisory affecting Catalina and Santa Barbara Islands until Saturday midday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:00:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "mention_text": "Santa Barbara",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Santa Barbara, Santa Barbara County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 112224,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6908566,
+          33.4657158
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/24/coastal-flood-advisory-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-from-friday-to-sunday/",
+        "title": "Coastal flood advisory issued for Orange County Coast and San Diego County Coastal Areas from Friday to Sunday",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:30:40Z",
+        "url": "https://www.ocregister.com/2026/12/24/coastal-flood-advisory-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-from-friday-to-sunday/",
+        "mention_text": "Orange County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Orange County Creamery, 34255, Pacific Coast Highway, Toovunga, South Cove, Dana Point, Orange County, California, 92629, United States",
+        "osm_type": "ice_cream",
+        "osm_id": 13327327772,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/24/coastal-flood-advisory-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-from-friday-to-sunday/",
+        "title": "Coastal flood advisory issued for Orange County Coast and San Diego County Coastal Areas from Friday to Sunday",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:30:40Z",
+        "url": "https://www.ocregister.com/2026/12/24/coastal-flood-advisory-issued-for-orange-county-coast-and-san-diego-county-coastal-areas-from-friday-to-sunday/",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7893178,
+          32.182598
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318701289.html",
+        "title": "UPDATE: Flood advisory issued for Henderson County until Thursday evening",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:57:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318701289.html",
+        "mention_text": "Henderson County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Henderson County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839045,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318724155.html",
+        "title": "South Washington Coast placed under a coastal flood advisory early Thursday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T22:06:02Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318724155.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5970308,
+          35.4804633
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318721162.html",
+        "title": "UPDATE: Flood advisory for Eastern North Carolina has been canceled, says the NWS",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T21:23:05Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318721162.html",
+        "mention_text": "Eastern North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Eastern Correctional Institution, 2821, NC 903, Maury, Greene County, North Carolina, 28554, United States",
+        "osm_type": "prison",
+        "osm_id": 1353026405,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.6749486,
+          33.3926893
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.eastbaytimes.com/2026/12/24/flood-advisory-for-delta-until-thursday-night/",
+        "title": "Flood advisory for Delta until Thursday night",
+        "source": "East Bay Times",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T15:43:14Z",
+        "url": "https://www.eastbaytimes.com/2026/12/24/flood-advisory-for-delta-until-thursday-night/",
+        "mention_text": "Delta",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Delta County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1839215,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8192175,
+          30.7642828
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318704586.html",
+        "title": "Flood advisory affecting Polk County until Wednesday evening triggered by prolonged rain",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T17:49:06Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318704586.html",
+        "mention_text": "Polk County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Polk County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 1841042,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318706684.html",
+        "title": "Flood advisory issued for Northern California until Thursday night",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T19:33:08Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318706684.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7942944,
+          26.1421976
+        ]
+      },
+      "properties": {
+        "article_id": "https://patch.com/california/belmontshore/coastal-flood-advisory-effect-through-saturday-belmont-shore-naples-la",
+        "title": "Coastal Flood Advisory In Effect Through Saturday Belmont Shore, Naples, LA County Beaches",
+        "source": "Patch",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:46:50Z",
+        "url": "https://patch.com/california/belmontshore/coastal-flood-advisory-effect-through-saturday-belmont-shore-naples-la",
+        "mention_text": "Naples",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Naples, Collier County, Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 1216778,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.4776682,
+          38.4651663
+        ]
+      },
+      "properties": {
+        "article_id": "https://patch.com/california/belmontshore/coastal-flood-advisory-effect-through-saturday-belmont-shore-naples-la",
+        "title": "Coastal Flood Advisory In Effect Through Saturday Belmont Shore, Naples, LA County Beaches",
+        "source": "Patch",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:46:50Z",
+        "url": "https://patch.com/california/belmontshore/coastal-flood-advisory-effect-through-saturday-belmont-shore-naples-la",
+        "mention_text": "LA County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Lane County, Kansas, 67839, United States",
+        "osm_type": "administrative",
+        "osm_id": 1070377,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5970308,
+          35.4804633
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318714457.html",
+        "title": "Eastern North Carolina placed under a flood advisory until Thursday morning",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T08:41:07Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318714457.html",
+        "mention_text": "Eastern North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Eastern Correctional Institution, 2821, NC 903, Maury, Greene County, North Carolina, 28554, United States",
+        "osm_type": "prison",
+        "osm_id": 1353026405,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318706684.html",
+        "title": "Flood advisory issued for Northern California until Thursday night",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T19:33:08Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318706684.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.272863,
+          37.8708393
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.myrtlebeachonline.com/news/weather-news/article318709189.html",
+        "title": "UPDATE: Flood advisory for Berkeley and Charleston counties Thursday morning",
+        "source": "Myrtle Beach Sun News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T21:57:00Z",
+        "url": "https://www.myrtlebeachonline.com/news/weather-news/article318709189.html",
+        "mention_text": "Berkeley",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Berkeley, Alameda County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 2833528,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9561147,
+          32.8210095
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.myrtlebeachonline.com/news/weather-news/article318709189.html",
+        "title": "UPDATE: Flood advisory for Berkeley and Charleston counties Thursday morning",
+        "source": "Myrtle Beach Sun News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T21:57:00Z",
+        "url": "https://www.myrtlebeachonline.com/news/weather-news/article318709189.html",
+        "mention_text": "Charleston",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Charleston, Charleston County, South Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 194119,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318710063.html",
+        "title": "Coastal flood advisory for South Washington Coast for Thursday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T23:05:13Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318710063.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sgvtribune.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "title": "Coastal flood advisory affecting Los Angeles County beaches until Saturday midday",
+        "source": "San Gabriel Valley Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:03:41Z",
+        "url": "https://www.sgvtribune.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://t.co/onJFwCTBOX",
+        "title": "Coastal flood advisory affecting Los Angeles County beaches until Saturday midday \u2013 Pasadena Star News",
+        "source": "Howl.link",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T17:32:30Z",
+        "url": "https://t.co/onJFwCTBOX",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318656379.html",
+        "title": "Coastal flood advisory for South Washington Coast until early Thursday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-21T01:58:05Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318656379.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-25T13:17:56.289928+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-24T13:28:25.621274+00:00",
-    "total_features": 6741
+    "last_updated": "2026-12-25T13:17:56.322425+00:00",
+    "total_features": 6803
   }
 }
