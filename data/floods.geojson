@@ -176878,11 +176878,557 @@
         "osm_id": 681314682,
         "run_at": "2026-12-25T13:17:56.289928+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.8239316,
+          44.7339679
+        ]
+      },
+      "properties": {
+        "article_id": "https://wgme.com/news/local/flood-warning-issued-for-kennebec-river-as-holiday-storm-threatens-augusta",
+        "title": "Flood warning issued for Kennebec River as holiday storm threatens Augusta",
+        "source": "WGME",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T03:05:40Z",
+        "url": "https://wgme.com/news/local/flood-warning-issued-for-kennebec-river-as-holiday-storm-threatens-augusta",
+        "mention_text": "Kennebec River",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Kennebec River, Maine, United States",
+        "osm_type": "river",
+        "osm_id": 5199133,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9748429,
+          33.4709714
+        ]
+      },
+      "properties": {
+        "article_id": "https://wgme.com/news/local/flood-warning-issued-for-kennebec-river-as-holiday-storm-threatens-augusta",
+        "title": "Flood warning issued for Kennebec River as holiday storm threatens Augusta",
+        "source": "WGME",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T03:05:40Z",
+        "url": "https://wgme.com/news/local/flood-warning-issued-for-kennebec-river-as-holiday-storm-threatens-augusta",
+        "mention_text": "Augusta",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Augusta, Richmond County, Georgia, United States",
+        "osm_type": "administrative",
+        "osm_id": 11078175,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0115135,
+          36.3560545
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318732919.html",
+        "title": "UPDATE: Flood warning issued for Hertford County until further notice",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T04:03:06Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318732919.html",
+        "mention_text": "Hertford County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Hertford County, North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 1242000,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.769544,
+          48.1179702
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318730930.html",
+        "title": "UPDATE: Coastal flood warning issued for Port Townsend area for Saturday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T00:30:07Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318730930.html",
+        "mention_text": "Port Townsend",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Port Townsend, Jefferson County, Washington, United States",
+        "osm_type": "administrative",
+        "osm_id": 237889,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9680842,
+          40.7489457
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/newyork/video/new-yorks-stormy-weather-not-letting-up-as-flash-flood-warnings-continue/",
+        "title": "New York's stormy weather not letting up as flash flood warnings continue",
+        "source": "CBS News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:19:00Z",
+        "url": "https://www.cbsnews.com/newyork/video/new-yorks-stormy-weather-not-letting-up-as-flash-flood-warnings-continue/",
+        "mention_text": "New York's",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "United Nations Secretariat Building, 405, East 42nd Street, Tudor City, Manhattan Community Board 6, Manhattan, New York County, New York, 10017, United States",
+        "osm_type": "office",
+        "osm_id": 137989966,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4041622,
+          40.0757384
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nj.com/weather/2026/12/nj-weather-flash-flood-warning-issued-for-5-counties-as-powerful-storm-pounds-state.html",
+        "title": "N.J. weather: Flash flood warnings issued for 5 counties as powerful storm pounds state",
+        "source": "NJ.com",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T01:44:00Z",
+        "url": "https://www.nj.com/weather/2026/12/nj-weather-flash-flood-warning-issued-for-5-counties-as-powerful-storm-pounds-state.html",
+        "mention_text": "N.J.",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "New Jersey, United States",
+        "osm_type": "administrative",
+        "osm_id": 224951,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.6151915,
+          35.8044022
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "title": "Watch Christmas Eve storm drenching Eastern Seaboard as flash flood threat stretches from Florida to Maine - FWX",
+        "source": "FOX One",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T11:30:03Z",
+        "url": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "mention_text": "Eastern Seaboard",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Food Bank of Central and Eastern North Carolina, 1924, Capital Boulevard, Seaboard Station, Raleigh, Wake County, North Carolina, 27604, United States",
+        "osm_type": "social_facility",
+        "osm_id": 47880410,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4639835,
+          27.7567667
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "title": "Watch Christmas Eve storm drenching Eastern Seaboard as flash flood threat stretches from Florida to Maine - FWX",
+        "source": "FOX One",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T11:30:03Z",
+        "url": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "mention_text": "Florida",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Florida, United States",
+        "osm_type": "administrative",
+        "osm_id": 162050,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8590201,
+          45.709097
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "title": "Watch Christmas Eve storm drenching Eastern Seaboard as flash flood threat stretches from Florida to Maine - FWX",
+        "source": "FOX One",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T11:30:03Z",
+        "url": "https://www.fox.com/watch/clip/fmc-9wd6qrwuzj9as8ap/christmas-eve-storm-drenching-eastern-seaboard-as-flash-flood-threat-stretches-from-florida-to-maine",
+        "mention_text": "Maine",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Maine, United States",
+        "osm_type": "administrative",
+        "osm_id": 63512,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.737257,
+          43.9792797
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.beachconnection.net/news/nearly-30ft-waves-or-wa-king-tide-flooding-warnings.php",
+        "title": "Nearly 30-ft waves along Oregon / Washington coast, king tide flooding, varied warnings",
+        "source": "Oregon Coast Beach Connection",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T05:51:42Z",
+        "url": "https://www.beachconnection.net/news/nearly-30ft-waves-or-wa-king-tide-flooding-warnings.php",
+        "mention_text": "Oregon",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Oregon, United States",
+        "osm_type": "administrative",
+        "osm_id": 165476,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0363849,
+          38.8950982
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.beachconnection.net/news/nearly-30ft-waves-or-wa-king-tide-flooding-warnings.php",
+        "title": "Nearly 30-ft waves along Oregon / Washington coast, king tide flooding, varied warnings",
+        "source": "Oregon Coast Beach Connection",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T05:51:42Z",
+        "url": "https://www.beachconnection.net/news/nearly-30ft-waves-or-wa-king-tide-flooding-warnings.php",
+        "mention_text": "Washington",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Washington, District of Columbia, United States",
+        "osm_type": "city",
+        "osm_id": 5396194,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.5218277,
+          58.7505385
+        ]
+      },
+      "properties": {
+        "article_id": "https://weather.com/2026/12/25/news/weather/video/king-salmon-california-christmas-eve-flood-levee-el-nino",
+        "title": "Christmas Eve king tide flooding in King Salmon, California",
+        "source": "The Weather Channel",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T17:05:14Z",
+        "url": "https://weather.com/2026/12/25/news/weather/video/king-salmon-california-christmas-eve-flood-levee-el-nino",
+        "mention_text": "King Salmon",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "King Salmon, Bristol Bay Borough, Alaska, 99613, United States",
+        "osm_type": "census",
+        "osm_id": 254002,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://weather.com/2026/12/25/news/weather/video/king-salmon-california-christmas-eve-flood-levee-el-nino",
+        "title": "Christmas Eve king tide flooding in King Salmon, California",
+        "source": "The Weather Channel",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T17:05:14Z",
+        "url": "https://weather.com/2026/12/25/news/weather/video/king-salmon-california-christmas-eve-flood-levee-el-nino",
+        "mention_text": "California",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.8432342,
+          34.0309071
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "title": "UPDATE: Coastal flood advisory affecting Malibu Coast and Los Angeles until Saturday midday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T22:57:08Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "mention_text": "Malibu Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Pacific Coast Highway, Trancas, Malibu, Los Angeles County, California, 90265, United States",
+        "osm_type": "trunk",
+        "osm_id": 717439956,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "title": "UPDATE: Coastal flood advisory affecting Malibu Coast and Los Angeles until Saturday midday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-25T22:57:08Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318720244.html",
+        "mention_text": "Los Angeles",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318719663.html",
+        "title": "Northern California placed under a flood advisory until Thursday night",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:06:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318719663.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318723247.html",
+        "title": "Coastal flood advisory issued for San Diego County Coastal Areas and Orange County Coastal",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T20:49:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318723247.html",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0392919,
+          35.6729639
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.charlotteobserver.com/news/weather-news/article318703878.html",
+        "title": "Western North Carolina placed under a flood advisory until Wednesday afternoon",
+        "source": "Charlotte Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-23T17:06:07Z",
+        "url": "https://www.charlotteobserver.com/news/weather-news/article318703878.html",
+        "mention_text": "North Carolina",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Carolina, United States",
+        "osm_type": "administrative",
+        "osm_id": 224045,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dailynews.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "title": "Coastal flood advisory affecting Los Angeles County beaches until Saturday midday",
+        "source": "Los Angeles Daily News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T16:39:07Z",
+        "url": "https://www.dailynews.com/2026/12/24/coastal-flood-advisory-affecting-los-angeles-county-beaches-until-saturday-midday/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3377317,
+          47.5906404
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318724163.html",
+        "title": "UPDATE: Coastal flood advisory affecting South Washington Coast early Thursday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T22:31:05Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318724163.html",
+        "mention_text": "South Washington Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Coast Guard Museum Northwest, 1519, Alaskan Way South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "osm_type": "museum",
+        "osm_id": 681314682,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5959641,
+          29.8298971
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsobserver.com/news/weather-news/article318709290.html",
+        "title": "UPDATE: The current flood advisory for Caldwell County will expire at 9 p.m.",
+        "source": "Raleigh News & Observer",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-24T02:33:07Z",
+        "url": "https://www.newsobserver.com/news/weather-news/article318709290.html",
+        "mention_text": "Caldwell County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Caldwell County, Texas, United States",
+        "osm_type": "administrative",
+        "osm_id": 92017,
+        "run_at": "2026-12-26T12:40:30.638765+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-25T13:17:56.322425+00:00",
-    "total_features": 6803
+    "last_updated": "2026-12-26T12:40:30.677863+00:00",
+    "total_features": 6824
   }
 }
