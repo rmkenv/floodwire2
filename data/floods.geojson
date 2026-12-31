@@ -181844,11 +181844,1103 @@
         "osm_id": 1835363,
         "run_at": "2026-12-30T13:55:13.045774+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.190009,
+          38.6254063
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318808636.html",
+        "title": "UPDATE: Flash flood warning active for San Luis Obispo County early Thursday morning",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:06:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318808636.html",
+        "mention_text": "San Luis",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Saint Louis, Missouri, United States",
+        "osm_type": "administrative",
+        "osm_id": 1180533,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9644242,
+          38.6404024
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318808591.html",
+        "title": "Flash flood warning issued for southern SLO County",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T09:10:38Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318808591.html",
+        "mention_text": "SLO County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Salem-Leckrone Airport, Airport Road, Salem, Marion County, Illinois, 62881, United States",
+        "osm_type": "aerodrome",
+        "osm_id": 190665296,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.0779359,
+          34.4458248
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-ventura-san-luis-obispo-today-december-31-where-until-when",
+        "title": "Where are the flash flood warnings in Ventura and SLO counties? Oxnard to Pismo Beach, until dawn",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:10:17Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-ventura-san-luis-obispo-today-december-31-where-until-when",
+        "mention_text": "Ventura",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Ventura County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396505,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.641288,
+          35.1427436
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nacionale.com/en/articles/flash-flood-warning-ventura-san-luis-obispo-today-december-31-where-until-when",
+        "title": "Where are the flash flood warnings in Ventura and SLO counties? Oxnard to Pismo Beach, until dawn",
+        "source": "Nacionale",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:10:17Z",
+        "url": "https://www.nacionale.com/en/articles/flash-flood-warning-ventura-san-luis-obispo-today-december-31-where-until-when",
+        "mention_text": "Pismo Beach",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Pismo Beach, San Luis Obispo County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 5192509,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.387742,
+          36.2231079
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.forth.news/stories/CiXYkPZm6aq21HqHUfuat",
+        "title": "Severe Flash Flood Warning Issued for Timber Burn Area in Monterey County, CA",
+        "source": "Forth.News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T02:45:38Z",
+        "url": "https://www.forth.news/stories/CiXYkPZm6aq21HqHUfuat",
+        "mention_text": "Monterey County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Monterey County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396485,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.0779359,
+          34.4458248
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318808311.html",
+        "title": "UPDATE: Flash flood warning in place for Ventura County early Thursday morning",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T10:44:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318808311.html",
+        "mention_text": "Ventura County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Ventura County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396505,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2803933,
+          40.1541581
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.courierpostonline.com/story/weather/2026/12/30/weather-alert-cumberland-county-nj-flood-warning-dec-30/93423353007/",
+        "title": "Flood warning issued for Cumberland County",
+        "source": "Courier-Post",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T15:51:00Z",
+        "url": "https://www.courierpostonline.com/story/weather/2026/12/30/weather-alert-cumberland-county-nj-flood-warning-dec-30/93423353007/",
+        "mention_text": "Cumberland County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Cumberland County, Pennsylvania, United States",
+        "osm_type": "administrative",
+        "osm_id": 417440,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.763275,
+          34.395342
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox10phoenix.com/weather/arizona-weather-forecast-123026",
+        "title": "Arizona weather forecast: New Year's Day storm brings rain, flash flood threat and heavy snow",
+        "source": "FOX 10 Phoenix",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T15:06:50Z",
+        "url": "https://www.fox10phoenix.com/weather/arizona-weather-forecast-123026",
+        "mention_text": "Arizona",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Arizona, United States",
+        "osm_type": "administrative",
+        "osm_id": 162018,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.899142,
+          37.6090291
+        ]
+      },
+      "properties": {
+        "article_id": "https://hoodline.com/2026/12/flash-flood-warning-hits-western-alameda-county-officials-urge-higher-ground-now/",
+        "title": "Flash Flood Warning Hits Western Alameda County, Officials Urge Higher Ground Now",
+        "source": "Hoodline",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T22:53:52Z",
+        "url": "https://hoodline.com/2026/12/flash-flood-warning-hits-western-alameda-county-officials-urge-higher-ground-now/",
+        "mention_text": "Alameda County",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Alameda County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396499,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.5383352,
+          39.0573125
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.lakeconews.com/en/86035-national-weather-service-issues-flood-watch-for-lucas-fire-burn-area-due-to-winter-storms",
+        "title": "National Weather Service issues flood watch for Lucas Fire burn area due to winter storms",
+        "source": "Lake County News,California",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T16:04:02Z",
+        "url": "https://www.lakeconews.com/en/86035-national-weather-service-issues-flood-watch-for-lucas-fire-burn-area-due-to-winter-storms",
+        "mention_text": "Lucas Fire",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Lucas Rural Fire District 2, South Main Street, Lucas, Russell County, Kansas, 67648, United States",
+        "osm_type": "fire_station",
+        "osm_id": 366763471,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2427676,
+          34.0536923
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.fox.com/watch/clip/fmc-1fo8hfp0qm0lnqn5/los-angeles-faces-major-flash-flood-risk-from-multi-day-storm",
+        "title": "Watch Los Angeles faces major flash flood risk from multi-day storm - Fox Weather First",
+        "source": "FOX One",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T11:14:45Z",
+        "url": "https://www.fox.com/watch/clip/fmc-1fo8hfp0qm0lnqn5/los-angeles-faces-major-flash-flood-risk-from-multi-day-storm",
+        "mention_text": "Los Angeles",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Los Angeles, Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 207359,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/videos/flash-flood-threat-targets-california-170828543.html",
+        "title": "Flash flood threat targets California as storms rage through New Year's Day",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T17:08:28Z",
+        "url": "https://www.yahoo.com/news/videos/flash-flood-threat-targets-california-170828543.html",
+        "mention_text": "California",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.6846349,
+          37.2333253
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/29/flood-warning-issued-for-santa-clara-county-until-wednesday-morning-moderate-flooding-is-projected/",
+        "title": "Flood warning issued for Santa Clara County until Wednesday morning \u2013 moderate flooding is projected",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T00:04:40Z",
+        "url": "https://www.mercurynews.com/2026/12/29/flood-warning-issued-for-santa-clara-county-until-wednesday-morning-moderate-flooding-is-projected/",
+        "mention_text": "Santa Clara County",
+        "flood_type": "unknown",
+        "confidence": 0.7,
+        "osm_display": "Santa Clara County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396501,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.763275,
+          34.395342
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/arizona-weather-forecast-years-day-150650859.html",
+        "title": "Arizona weather forecast: New Year's Day storm brings rain, flash flood threat and heavy snow",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T15:06:50Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/arizona-weather-forecast-years-day-150650859.html",
+        "mention_text": "Arizona",
+        "flood_type": "flash_flood",
+        "confidence": 0.9,
+        "osm_display": "Arizona, United States",
+        "osm_type": "administrative",
+        "osm_id": 162018,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2741121,
+          36.9096897
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yahoo.com/news/weather-news/articles/coastal-flood-warning-issued-sussex-201851613.html",
+        "title": "Coastal flood warning issued for Sussex County",
+        "source": "Yahoo",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-28T20:18:51Z",
+        "url": "https://www.yahoo.com/news/weather-news/articles/coastal-flood-warning-issued-sussex-201851613.html",
+        "mention_text": "Sussex County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Sussex County, Virginia, United States",
+        "osm_type": "administrative",
+        "osm_id": 2534207,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2174647,
+          43.3678937
+        ]
+      },
+      "properties": {
+        "article_id": "https://kval.com/news/local/king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "title": "King tide flooding hits Coos Bay apartment, ruining medical equipment on 8th Street",
+        "source": "KVAL",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T00:29:47Z",
+        "url": "https://kval.com/news/local/king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "mention_text": "Coos Bay",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Coos Bay, Coos County, Oregon, 97420, United States",
+        "osm_type": "administrative",
+        "osm_id": 186285,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1537918,
+          39.9511591
+        ]
+      },
+      "properties": {
+        "article_id": "https://kval.com/news/local/king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "title": "King tide flooding hits Coos Bay apartment, ruining medical equipment on 8th Street",
+        "source": "KVAL",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T00:29:47Z",
+        "url": "https://kval.com/news/local/king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "mention_text": "8th Street",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "8th Street, Market Street, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19107, United States",
+        "osm_type": "station",
+        "osm_id": 5372039289,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318801768.html",
+        "title": "Coastal flood advisory issued for San Diego County Coastal Areas and Orange County Coastal",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T21:27:06Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318801768.html",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6908566,
+          33.4657158
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/30/coastal-flood-advisory-for-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-morning/",
+        "title": "Coastal flood advisory for Orange County Coast and San Diego County Coastal Areas until Saturday morning",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T21:14:59Z",
+        "url": "https://www.ocregister.com/2026/12/30/coastal-flood-advisory-for-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-morning/",
+        "mention_text": "Orange County Coast",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Orange County Creamery, 34255, Pacific Coast Highway, Toovunga, South Cove, Dana Point, Orange County, California, 92629, United States",
+        "osm_type": "ice_cream",
+        "osm_id": 13327327772,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.7706277,
+          32.9637838
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.ocregister.com/2026/12/30/coastal-flood-advisory-for-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-morning/",
+        "title": "Coastal flood advisory for Orange County Coast and San Diego County Coastal Areas until Saturday morning",
+        "source": "Orange County Register",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T21:14:59Z",
+        "url": "https://www.ocregister.com/2026/12/30/coastal-flood-advisory-for-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-morning/",
+        "mention_text": "San Diego County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Diego County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396482,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2174647,
+          43.3678937
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/news/5099867181173-king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "title": "King tide flooding hits Coos Bay apartment, ruining medical equipment on 8th Street",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T01:26:28Z",
+        "url": "https://www.newsbreak.com/news/5099867181173-king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "mention_text": "Coos Bay",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "Coos Bay, Coos County, Oregon, 97420, United States",
+        "osm_type": "administrative",
+        "osm_id": 186285,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1537918,
+          39.9511591
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.newsbreak.com/news/5099867181173-king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "title": "King tide flooding hits Coos Bay apartment, ruining medical equipment on 8th Street",
+        "source": "NewsBreak: Local News & Alerts",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T01:26:28Z",
+        "url": "https://www.newsbreak.com/news/5099867181173-king-tide-flooding-hits-coos-bay-apartment-ruining-medical-equipment-on-8th-street",
+        "mention_text": "8th Street",
+        "flood_type": "sunny_day",
+        "confidence": 0.9,
+        "osm_display": "8th Street, Market Street, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19107, United States",
+        "osm_type": "station",
+        "osm_id": 5372039289,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.755997,
+          36.7014631
+        ]
+      },
+      "properties": {
+        "article_id": "https://cedarnews.net/newstasks/1373573/flood-advisory-issued-for-4-california-counties-7/",
+        "title": "Flood advisory issued for 4 California counties",
+        "source": "cedarnews.net",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T14:35:03Z",
+        "url": "https://cedarnews.net/newstasks/1373573/flood-advisory-issued-for-4-california-counties-7/",
+        "mention_text": "California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "California, United States",
+        "osm_type": "administrative",
+        "osm_id": 165475,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318809064.html",
+        "title": "UPDATE: Northern California under a flood advisory until Thursday morning",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T13:12:06Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318809064.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4074712,
+          36.5595325
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.modbee.com/news/weather-news/article318802202.html",
+        "title": "UPDATE: The current flood advisory for Inyo County will expire at 1:30 a.m.",
+        "source": "Modesto Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T09:50:06Z",
+        "url": "https://www.modbee.com/news/weather-news/article318802202.html",
+        "mention_text": "Inyo County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Inyo County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396491,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.presstelegram.com/2026/12/31/update-flood-advisory-active-for-los-angeles-county-until-thursday-morning-due-to-persistent-rainfall/",
+        "title": "Update: Flood advisory active for Los Angeles County until Thursday morning due to persistent rainfall",
+        "source": "Press Telegram",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:35:48Z",
+        "url": "https://www.presstelegram.com/2026/12/31/update-flood-advisory-active-for-los-angeles-county-until-thursday-morning-due-to-persistent-rainfall/",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.753822,
+          35.3145701
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318808351.html",
+        "title": "UPDATE: Flood advisory active for Kern County early Thursday morning, says the NWS",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:16:12Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318808351.html",
+        "mention_text": "Kern County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Kern County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396494,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.702667,
+          34.4221319
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318798596.html",
+        "title": "UPDATE: Flood advisory affecting Santa Barbara and Ventura counties until 1 a.m. Thursday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T04:16:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318798596.html",
+        "mention_text": "Santa Barbara",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Santa Barbara, Santa Barbara County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 112224,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.0779359,
+          34.4458248
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318798596.html",
+        "title": "UPDATE: Flood advisory affecting Santa Barbara and Ventura counties until 1 a.m. Thursday",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T04:16:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318798596.html",
+        "mention_text": "Ventura",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Ventura County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396505,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.78483,
+          36.7394421
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sanluisobispo.com/news/weather-news/article318800594.html",
+        "title": "UPDATE: The current flood advisory for Fresno and Tulare counties will expire at 5 p.m.",
+        "source": "San Luis Obispo Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T01:12:08Z",
+        "url": "https://www.sanluisobispo.com/news/weather-news/article318800594.html",
+        "mention_text": "Fresno",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Fresno, Fresno County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 112443,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318787855.html",
+        "title": "UPDATE: Northern California placed under a flood advisory Wednesday afternoon",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T21:25:07Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318787855.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/31/san-francisco-and-san-mateo-counties-under-a-flood-advisory-early-thursday-morning-due-to-intense-downpours/",
+        "title": "San Francisco and San Mateo counties under a flood advisory early Thursday morning due to intense downpours",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T09:55:35Z",
+        "url": "https://www.mercurynews.com/2026/12/31/san-francisco-and-san-mateo-counties-under-a-flood-advisory-early-thursday-morning-due-to-intense-downpours/",
+        "mention_text": "San Francisco",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 111968,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3330573,
+          37.496904
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/31/san-francisco-and-san-mateo-counties-under-a-flood-advisory-early-thursday-morning-due-to-intense-downpours/",
+        "title": "San Francisco and San Mateo counties under a flood advisory early Thursday morning due to intense downpours",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T09:55:35Z",
+        "url": "https://www.mercurynews.com/2026/12/31/san-francisco-and-san-mateo-counties-under-a-flood-advisory-early-thursday-morning-due-to-intense-downpours/",
+        "mention_text": "San Mateo",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Mateo County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396498,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5425906,
+          40.4781958
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318795885.html",
+        "title": "UPDATE: Flood advisory for Northern California forecast to expire at 11 a.m.",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T19:20:13Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318795885.html",
+        "mention_text": "Northern California",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Northern California Veterans Cemetery, Shasta County, California, United States",
+        "osm_type": "cemetery",
+        "osm_id": 693124337,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.4126399,
+          39.3176491
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercedsunstar.com/news/weather-news/article318784541.html",
+        "title": "UPDATE: The flood advisory for Mendocino County is predicted to expire at 7:45 a.m.",
+        "source": "Merced Sun-Star",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T16:06:11Z",
+        "url": "https://www.mercedsunstar.com/news/weather-news/article318784541.html",
+        "mention_text": "Mendocino County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Mendocino County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396489,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4809573,
+          47.261437
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318706331.html",
+        "title": "UPDATE: Coastal flood advisory issued for North Puget Sound region for Tuesday",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-28T22:44:08Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318706331.html",
+        "mention_text": "North Puget Sound",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "University of Puget Sound, 1500, North Warner Street, Central Tacoma, Tacoma, Pierce County, Washington, 98416, United States",
+        "osm_type": "university",
+        "osm_id": 24727532,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.modbee.com/news/weather-news/article318763605.html",
+        "title": "UPDATE: North Bay under a flood advisory Tuesday evening triggered by prolonged downpours",
+        "source": "Modesto Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-30T01:46:07Z",
+        "url": "https://www.modbee.com/news/weather-news/article318763605.html",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7797972,
+          42.7647416
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/weather-news/article318737768.html",
+        "title": "North Bay under a flood advisory until Saturday midday due to heavy rainfall",
+        "source": "Sacramento Bee",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T15:50:09Z",
+        "url": "https://www.sacbee.com/news/weather-news/article318737768.html",
+        "mention_text": "North Bay",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "North Bay, Racine County, Wisconsin, United States",
+        "osm_type": "administrative",
+        "osm_id": 251484,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.769544,
+          48.1179702
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.theolympian.com/news/weather-news/article318766756.html",
+        "title": "UPDATE: Coastal flood advisory issued for Port Townsend area for Tuesday",
+        "source": "The Olympian",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-28T22:44:07Z",
+        "url": "https://www.theolympian.com/news/weather-news/article318766756.html",
+        "mention_text": "Port Townsend",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Port Townsend, Jefferson County, Washington, United States",
+        "osm_type": "administrative",
+        "osm_id": 237889,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3558473,
+          37.7884969
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.mercurynews.com/2026/12/29/flood-advisory-for-bay-area-until-early-tuesday-evening-caused-by-substantial-rain/",
+        "title": "Flood advisory for Bay Area until early Tuesday evening caused by substantial rain",
+        "source": "The Mercury News",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-29T21:43:59Z",
+        "url": "https://www.mercurynews.com/2026/12/29/flood-advisory-for-bay-area-until-early-tuesday-evening-caused-by-substantial-rain/",
+        "mention_text": "Bay Area",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "San Francisco Bay Area, San Francisco, California, 94017, United States",
+        "osm_type": "region",
+        "osm_id": 2157162589,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.209681,
+          34.3155072
+        ]
+      },
+      "properties": {
+        "article_id": "https://t.co/l5KjwV9yK8",
+        "title": "Update: Flood advisory active for Los Angeles County until Thursday morning due to persistent rainfall",
+        "source": "Howl.Link",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-31T11:04:08Z",
+        "url": "https://t.co/l5KjwV9yK8",
+        "mention_text": "Los Angeles County",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Los Angeles County, California, United States",
+        "osm_type": "administrative",
+        "osm_id": 396479,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6713406,
+          -14.2386042
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thenewstribune.com/news/weather-news/article318706220.html",
+        "title": "UPDATE: Eastern Strait of Juan de Fuca under a coastal flood advisory until Saturday evening",
+        "source": "Tacoma News Tribune",
+        "outlet_city": null,
+        "outlet_region": null,
+        "published_at": "2026-12-26T18:30:09Z",
+        "url": "https://www.thenewstribune.com/news/weather-news/article318706220.html",
+        "mention_text": "Eastern Strait",
+        "flood_type": "unknown",
+        "confidence": 0.0,
+        "osm_display": "Vai\u02bbava Strait, Vatia, Vaifanua County, Eastern District, American Samoa, United States",
+        "osm_type": "strait",
+        "osm_id": 836511494,
+        "run_at": "2026-12-31T14:08:46.340249+00:00"
+      }
     }
   ],
   "_metadata": {
     "description": "Flood news geocoder \u2014 nightly ETL output",
-    "last_updated": "2026-12-30T13:55:13.078654+00:00",
-    "total_features": 6994
+    "last_updated": "2026-12-31T14:08:46.376271+00:00",
+    "total_features": 7036
   }
 }
